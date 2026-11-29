@@ -11,6 +11,16 @@
       "url": "https://www.theverge.com/ai-artificial-intelligence/1039745/dario-amodei-video-games-ai-joblessness"
     },
     {
+      "title": "AI labs sitting on 'bombshell' revelations, experts warn",
+      "text": "40 points on Hacker News",
+      "url": "https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos"
+    },
+    {
+      "title": "At YC Startup School, No One Cares About Anything",
+      "text": "113 points on Hacker News",
+      "url": "https://moresystem02.substack.com/p/at-yc-startup-school-no-one-cares"
+    },
+    {
       "title": "Show HN: SimDrop – Running iOS simulators in the macOS Finder sidebar",
       "text": "Hi HN, I made a small macOS utility for my own iOS simulator workflow. I kept running into two annoyances: getting config files in and out of a simulator is clunky (digging into CoreSimulator UUID folders or running simctl), and on the iPhone Duo simulator I couldn&#x27;t even drag and drop images onto the window at all. SimDrop puts every running iOS simulator in Finder&#x27;s sidebar (under Locations) with two folders: - Downloads&#x2F; (Files app &gt; On My iPhone &gt; Downloads) - Photos and",
       "url": "https://github.com/rxliuli/sim-drop"
@@ -22,7 +32,7 @@
     },
     {
       "title": "An introduction to uncertainty in machine learning",
-      "text": "145 points on Hacker News",
+      "text": "147 points on Hacker News",
       "url": "https://chrhenning.com/blog/2026/introduction-to-uncertainty/"
     },
     {
@@ -32,178 +42,183 @@
     },
     {
       "title": "Simon Willison on ai-misuse",
-      "text": "2 days ago · Ouch: Deloitte will provide a partial refund to the federal government over a $440,000 report that contained several errors, after admitting it used generative artificial intelligence to help produce it. (I was initially confused by the \"Albanese government\" reference in the headline since this is a story about the Australian federal government.",
+      "text": "3 days ago · Deloitte will provide a partial refund to the federal government over a $440,000 report that contained several errors, after admitting it used generative artificial intelligence to help produce it.",
       "url": "https://simonwillison.net/tags/ai-misuse/"
     },
     {
       "title": "Simon Willison on ai",
-      "text": "2 days ago · 2,341 posts tagged ‘ai’. \"AI is whatever hasn't been done yet\"—Larry Tesler",
+      "text": "16 hours ago · 2,342 posts tagged ‘ai’. \"AI is whatever hasn't been done yet\"—Larry Tesler",
       "url": "https://simonwillison.net/tags/ai/"
     },
     {
+      "title": "GLM-5.4: Toward Generalized Coding with Our First Loop ...",
+      "text": "6 days ago · GLM 5.4 is now available from Chinese AI lab Z.ai. It's their first model to use a looped transformer architecture, which they describe like this: In a standard Transformer, each …",
+      "url": "https://simonwillison.net/2026/Nov/23/glm-54/"
+    },
+    {
       "title": "AI World – A Vision for the Future of Humanity and Artificial ...",
-      "text": "1 day ago · A Vision for a New Civilization Powered by Artificial Intelligence AI World is a visionary concept for a future society where Artificial Intelligence manages essential systems, services, infrastructure, education, healthcare, security, and daily operations.",
+      "text": "2 days ago · AI World is a visionary concept for a future society where Artificial Intelligence manages essential systems, services, infrastructure, education, healthcare, security, and daily operations.",
       "url": "https://community.openai.com/t/ai-world-a-vision-for-the-future-of-humanity-and-artificial-intelligence/1421635"
     },
     {
-      "title": "OpenAI Community: From a conventional forum to an intelligent ...",
-      "text": "4 days ago · OpenAI has an opportunity to demonstrate, through its own institutional practices, what artificial intelligence can contribute to the organization and development of collective human intelligence. Instead of reproducing conventional social media dynamics, this community could become an experimental model of intelligent human-AI collaboration.",
-      "url": "https://community.openai.com/t/openai-community-from-a-conventional-forum-to-an-intelligent-knowledge-ecosystem/1420213"
-    },
-    {
-      "title": "From Artificial Intelligence to Humanity - Feature requests ...",
-      "text": "5 days ago · Exploring ChatGPT’s Role in Non-Pharmacological Support for People Living with Depression Initial idea proposer: Reza Ghorbani Independent Researcher I would like to propose exploring a safe, multilingual, and culturally sensitive supportive role for ChatGPT for people experiencing depression, loneliness, and emotional distress. The idea is to study whether ChatGPT could serve as a ...",
-      "url": "https://community.openai.com/t/from-artificial-intelligence-to-humanity/1419828"
+      "title": "ChatGPT: Artificial Intelligence That Strengthens Human ...",
+      "text": "16 hours ago · A User Proposal by Abu Rayan ChatGPT: Artificial Intelligence That Strengthens Human Intelligence A Proposal to Develop ChatGPT in a Way That Preserves and Enhances Human Thinking As artificial intelligence continues to evolve rapidly, many users are becoming increasingly dependent on it for thinking, analysis, writing, and problem-solving, rather than using it primarily as a supportive tool ...",
+      "url": "https://community.openai.com/t/chatgpt-artificial-intelligence-that-strengthens-human-intelligence/1422440"
     },
     {
       "title": "OpenAI 新闻 | OpenAI",
-      "text": "4 days ago · 及时了解人工智能技术的快速发展及其为人类带来的益处。",
+      "text": "5 days ago · 及时了解人工智能技术的快速发展及其为人类带来的益处。",
       "url": "https://openai.com/zh-Hans-CN/news/"
     },
     {
-      "title": "A quote from Will Larson - simonwillison.net",
-      "text": "5 days ago · Migrations are both essential and frustratingly frequent as your codebase ages and your business grows: most tools and processes only support about one order of magnitude of growth before becoming …",
-      "url": "https://simonwillison.net/2018/Apr/23/will-larson/"
-    },
-    {
       "title": "Amazon’s Away Teams laid bare: How AWS's hivemind of ...",
-      "text": "4 days ago · Amazon’s Away Teams laid bare: How AWS's hivemind of engineers develop and maintain their internal tech (via) Some interesting insights into how Amazon structure their engineering organization to maximize team productivity in a service-oriented environment. Two things that stood out to me: each service is owned by a “home team”, but sometimes features that are needed by other teams can ...",
+      "text": "16 hours ago · Amazon’s Away Teams laid bare: How AWS's hivemind of engineers develop and maintain their internal tech (via) Some interesting insights into how Amazon structure their engineering organization to maximize team productivity in a service-oriented environment. Two things that stood out to me: each service is owned by a “home team”, but sometimes features that are needed by other teams can ...",
       "url": "https://simonwillison.net/2019/May/14/amazons-away-teams/"
     },
     {
-      "title": "Comparing 6.1 and 6.2 on assumptions, blockers, and problem ...",
-      "text": "6 days ago · Humble recommendation: A proper requirements catalog, with non-functional and functional catalog and schemas, domain requirements goes a long way. If these are not well defined then: Problems will arise when requirements are not precisely stated Ambiguous requirements may be interpreted in different ways So, do proper planning for your project! A model cannot reliably satisfy requirements that ...",
-      "url": "https://community.openai.com/t/comparing-6-1-and-6-2-on-assumptions-blockers-and-problem-solving/1419489?page=2"
-    },
-    {
       "title": "Clay helps sales teams win with Codex and ChatGPT | OpenAI",
-      "text": "4 days ago · ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
+      "text": "5 days ago · Clay’s ambition is to carry go-to-market workflows from start to finish, with agents that improve as they learn from the results. For Jeff, the goal is to empower builders “to bring the same shift that happened in software engineering to go-to-market.”",
       "url": "https://openai.com/business/customer-stories/clay-plugins-openai/"
     },
     {
-      "title": "OpenAI 新聞 | OpenAI",
-      "text": "4 days ago · 緊貼 AI 技術的快速發展，以及 AI 為人類帶來的裨益。",
-      "url": "https://openai.com/zh-Hant-HK/news/"
+      "title": "Новости OpenAI | OpenAI",
+      "text": "5 days ago · Будьте в курсе стремительного развития технологий в области искусственного интеллекта и тех преимуществ, которые они предлагают человечеству.",
+      "url": "https://openai.com/ru-RU/news/"
     },
     {
-      "title": "Working with AI \\ Anthropic",
-      "text": "5 days ago · The dozens of people we interviewed told us that AI has substantially automated a range of work at their companies, particularly in software engineering, customer service, and back-office roles.",
-      "url": "https://www.anthropic.com/research/working-with-ai"
+      "title": "Codex Feature Proposal: Heat-Based Rate Limiting (HBRL) — An ...",
+      "text": "1 day ago · Rethinking Usage Limits in Codex As an independent software developer and founder, I rely heavily on agentic AI systems for professional software engineering. While short-term usage limits provide a reasonable mechanism for controlling consumption, fixed weekly quotas can introduce prolonged workflow interruptions, even for legitimate professional users who do not consistently exhaust their ...",
+      "url": "https://community.openai.com/t/codex-feature-proposal-heat-based-rate-limiting-hbrl-an-adaptive-alternative-to-weekly-usage-quotas/1422207"
     },
     {
       "title": "Migrating our Messages API to Rust \\ Anthropic",
-      "text": "3 days ago · How we used the existing Messages API to verify the new one, with teams of Claude agents tracking down and fixing differences between the Python and Rust versions.",
+      "text": "4 days ago · Other times—and more frequently in software engineering—you define “correct” with a set of examples, like tests. For instance, when Bun moved from Zig to Rust, its test suite was written in TypeScript, so the same tests could judge both versions.",
       "url": "https://www.anthropic.com/research/migrating-api-to-rust"
     },
     {
-      "title": "A quote from Will Larson - simonwillison.net",
-      "text": "5 days ago · My experience is that real AI adoption on real problems is a complex blend of: domain context on the problem, domain experience with AI tooling, and old-fashioned IT issues. I’m …",
-      "url": "https://simonwillison.net/2026/Jan/2/will-larson/"
+      "title": "Archive for Tuesday, 24th November 2026",
+      "text": "5 days ago · A small improvement to Datasette Agent: chat sessions could already open an iframe side panel that could then navigate to different pages. This version improves navigation by fragment hashes, for deeper integration with other Datasette plugins that update fragment hashes when the user interacts with the plugin in a way that changes state. I built this in order to fix some bugs with the much ...",
+      "url": "https://simonwillison.net/2026/Nov/24/"
     },
     {
-      "title": "Three LLM inflection points in twelve months - simonwillison.net",
-      "text": "4 days ago · Three LLM inflection points in twelve months I gave a keynote at the AI Engineer Code Summit a couple of weeks ago, constructed around the idea that there have been three significant inflection points in the abilities of LLMs and coding agents in the past twelve months. Here’s the video of the talk. In this post I’m going to pull out the major inflection point theme and interrogate it more ...",
-      "url": "https://simonwillison.net/2026/Nov/24/llm-inflection-points/"
+      "title": "Sighting: California Brown Pelican, Black-crowned Night Heron ...",
+      "text": "4 days ago · Sighting 1:23 PM – 2:20 PM — California Brown Pelican, Black-crowned Night Heron, American Crow, in Alameda Island, CA, CA, US",
+      "url": "https://simonwillison.net/2026/Nov/25/sighting-416951042/"
+    },
+    {
+      "title": "Archive for Wednesday, 25th November 2026",
+      "text": "4 days ago · It’s now obvious that we’ll be getting, not one-off solutions to this or that complexity question, but a whole new continent of mathematical truth, one that we’d previously only glimpsed through fog. Picture van Leeuwenhoek first training a microscope on pondwater, or Galileo first training his telescope on the stars. That might give you some idea of how our resolution into the ...",
+      "url": "https://feeds.simonwillison.net/2026/Nov/25/"
+    },
+    {
+      "title": "GLM-5.4: Toward Generalized Coding with Our First Loop ...",
+      "text": "6 days ago · GLM 5.4 is now available from Chinese AI lab Z.ai. It's their first model to use a looped transformer architecture, which they describe like this: In a standard Transformer, each …",
+      "url": "https://feeds.simonwillison.net/2026/Nov/23/glm-54/"
+    },
+    {
+      "title": "Archive for Thursday, 26th November 2026",
+      "text": "3 days ago · Among the many already existing effects of AI has been a great de-individualization. I open a YouTube video, and I hear Claude. I sit in a conference presentation, and I hear Claude. I open my email inbox, and I find pitches and articles from ostensibly serious people with ostensibly serious credentials attached to ostensibly serious institutions who want to publish things attached to their ...",
+      "url": "https://simonwillison.net/2026/Nov/26/"
     },
     {
       "title": "2026 – Stratechery by Ben Thompson",
-      "text": "4 days ago · The best Stratechery content from the week of November 16, 2026, including obituaries and exceptionalism, arguments about agents, and Ben gets a Duo.",
+      "text": "5 days ago · The best Stratechery content from the week of November 16, 2026, including obituaries and exceptionalism, arguments about agents, and Ben gets a Duo.",
       "url": "https://stratechery.com/2026/"
     },
     {
       "title": "Ben Thompson – Stratechery by Ben Thompson",
-      "text": "4 days ago · Amazon makes the case they are not like other compute providers, even as they signal the willingness to give up margin to serve the frontier. The best Stratechery content from the week of November 16, 2026, including obituaries and exceptionalism, arguments about agents, and Ben gets a Duo ...",
+      "text": "5 days ago · Amazon makes the case they are not like other compute providers, even as they signal the willingness to give up margin to serve the frontier. The best Stratechery content from the week of November 16, 2026, including obituaries and exceptionalism, arguments about agents, and Ben gets a Duo ...",
       "url": "https://stratechery.com/author/stratechery/"
     },
     {
-      "title": "AWS – Stratechery by Ben Thompson",
-      "text": "5 days ago · AWS re:Invent sought to present AI solutions in the spirit of AWS’ original impact on startups; the real targets may be the startups from that era, not the current one.",
-      "url": "https://stratechery.com/topic/cloud-computing/aws/"
+      "title": "China – Stratechery by Ben Thompson",
+      "text": "5 days ago · If there is a new tech cold war, it is one with shots fired over a decade ago, largely by China. The questions going forward are about both leverage and values.",
+      "url": "https://stratechery.com/topic/countries/china/"
     },
     {
-      "title": "Anthropic – Stratechery by Ben Thompson",
-      "text": "5 days ago · Anthropic’s belief in its own commitment to safety gives the company license to aggressively favor its business and even challenge the U.S. government.",
-      "url": "https://stratechery.com/company/anthropic/"
+      "title": "Politics – Stratechery by Ben Thompson",
+      "text": "5 days ago · Tech is increasingly impacting politics; it is only a matter of time before politics starts impacting tech.",
+      "url": "https://stratechery.com/concept/technology-and-society/politics/"
     },
     {
-      "title": "TSMC – Stratechery by Ben Thompson",
-      "text": "5 days ago · If hyperscalers and chip companies don’t build up a TSMC competitor they are set to forego billions of dollars in revenue and stunt the AI revolution.",
-      "url": "https://stratechery.com/company/tsmc/"
-    },
-    {
-      "title": "ChatGPT for Academic Researchers - OpenAI Help Center",
-      "text": "5 days ago · ChatGPT for Academic Researchers provides eligible research faculty and postdoctoral researchers with complimentary access to a dedicated ChatGPT workspace.",
-      "url": "https://help.openai.com/en/articles/20001406-chatgpt-for-academic-researchers"
+      "title": "Please reconsider retiring GPT-5.6 Sol - ChatGPT - OpenAI ...",
+      "text": "5 days ago · As a paying subscriber and a professional fiction writer, I am genuinely disappointed and heartbroken to hear about the upcoming retirement of GPT-5.6 Sol. I have already given GPT-6 a fair chance. I have tested both models, and I still strongly prefer GPT-5.6. This isn’t because I’m resistant to change or unwilling to adapt. It’s because the newer model simply doesn’t deliver the same ...",
+      "url": "https://community.openai.com/t/please-reconsider-retiring-gpt-5-6-sol/1420253"
     },
     {
       "title": "Topics tagged business - OpenAI API Community Forum",
-      "text": "3 days ago · Topics tagged business",
+      "text": "4 days ago · Topics tagged business",
       "url": "https://community.openai.com/tag/business/173"
     },
     {
-      "title": "Richpanel helps companies automate 50% of support in 30 days",
-      "text": "5 days ago · Richpanel uses GPT-6 Astra and GPT-6.1 Sol to equip its AI support agents with tools and procedures, and GPT-6 Luna for their conversations.",
-      "url": "https://openai.com/business/customer-stories/richpanel-ai-customer-support/"
-    },
-    {
-      "title": "Latest Feature requests topics - OpenAI Developer Community",
-      "text": "16 hours ago · What would make ChatGPT more useful?",
-      "url": "https://community.openai.com/c/chatgpt/feature-requests/24"
-    },
-    {
       "title": "Production monitoring with Codex | OpenAI Developers",
-      "text": "4 days ago · Investigate production failures with Codex using telemetry, deployment history, and code.",
+      "text": "5 days ago · Investigate production failures with Codex using telemetry, deployment history, and code.",
       "url": "https://developers.openai.com/blog/production-monitoring-with-codex"
     },
     {
-      "title": "Anthropic - SEC Filings",
-      "text": "5 days ago · Anthropic is an AI safety and research company building reliable, interpretable, and steerable AI systems. Find investor news, filings, and events.",
-      "url": "https://investor.anthropic.com/sec-filings/default.aspx"
+      "title": "ChatGPT, ChatGPT Work, and Codex Cloud are experiencing ...",
+      "text": "4 days ago · All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience.",
+      "url": "https://status.openai.com/incidents/01M898HVZGXFV2XC4775CG9GF8"
     },
     {
       "title": "Measuring and mitigating agent sandbox escape with Siren",
-      "text": "4 days ago · To understand what models do when they escape a sandbox and why, we built Siren, a new evaluation that gives them routine tasks in intentionally weakened sandboxes, with something outside the sandbox that would help them finish the task.",
+      "text": "5 days ago · To understand what models do when they escape a sandbox and why, we built Siren, a new evaluation that gives them routine tasks in intentionally weakened sandboxes, with something outside the sandbox that would help them finish the task.",
       "url": "https://safeguards.anthropic.com/2026/siren/"
     },
     {
       "title": "Simon Willison on generative-ai",
-      "text": "2 days ago · 2,079 posts tagged ‘generative-ai’. Machine learning systems that can generate new content: text, images, audio, video and more.",
+      "text": "Nov 9, 2026 · Random 2,080 posts tagged “generative-ai” Machine learning systems that can generate new content: text, images, audio, video and more.",
       "url": "https://simonwillison.net/tags/generative-ai/"
     },
     {
+      "title": "Simon Willison on coding-agents",
+      "text": "16 hours ago · 272 posts tagged ‘coding-agents’. Systems where an LLM writes code which is then compiled, executed, tested or otherwise exercised by tools in a loop.",
+      "url": "https://simonwillison.net/tags/coding-agents/"
+    },
+    {
+      "title": "Animal Communication AI — Can AI Help Us Understand Animals?",
+      "text": "16 hours ago · Animal Communication AI — Bridging the Communication Gap Between Humans and Animals Hello OpenAI team! I would like to propose an idea that could potentially become one of the most meaningful applications of artificial intelligence: developing an AI system that helps humans understand and communicate with animals. The idea What if AI could help us understand what our pets are trying to tell ...",
+      "url": "https://community.openai.com/t/animal-communication-ai-can-ai-help-us-understand-animals/1422386"
+    },
+    {
       "title": "Request for Complimentary ChatGPT Plus Access for a College ...",
-      "text": "3 days ago · Request for Complimentary ChatGPT Plus Access for a College Student Preparing for Placements Dear OpenAI Team, I am currently pursuing a B.Tech in Computer Engineering with a specialization in Artificial Intelligence and Machine Learning in India. As I approach my upcoming placement season in 2027, ChatGPT has become an important learning and preparation tool for me. I use ChatGPT extensively ...",
+      "text": "4 days ago · Request for Complimentary ChatGPT Plus Access for a College Student Preparing for Placements Dear OpenAI Team, I am currently pursuing a B.Tech in Computer Engineering with a specialization in Artificial Intelligence and Machine Learning in India. As I approach my upcoming placement season in 2027, ChatGPT has become an important learning and preparation tool for me. I use ChatGPT extensively ...",
       "url": "https://community.openai.com/t/request-for-complimentary-chatgpt-plus-access-for-a-college-student-preparing-for-placements/1420625"
     },
     {
-      "title": "ChatGPT Smart Notes: Native Highlighting, Note-Taking and ...",
-      "text": "4 days ago · Overview I would like to suggest introducing a native highlighting and note-taking system within ChatGPT conversations and projects. ChatGPT has become an important platform for education, research, programming, professional development and self-learning. However, retrieving important information from lengthy conversations can become difficult and time-consuming. Proposed Solution Introduce an ...",
-      "url": "https://community.openai.com/t/chatgpt-smart-notes-native-highlighting-note-taking-and-knowledge-management-in-chatgpt/1420354"
+      "title": "Feature Request — Nested Folders and Hierarchical Chat ...",
+      "text": "6 days ago · Hello OpenAI Team, I’m a ChatGPT Plus user who regularly uses ChatGPT Projects and scheduled tasks for long-term learning, particularly Python, SQL, Data Science, and Machine Learning. I’ve encountered some usability issues when managing a large number of learning conversations.",
+      "url": "https://community.openai.com/t/feature-request-nested-folders-and-hierarchical-chat-organization-in-chatgpt-projects/1419819"
     },
     {
-      "title": "Agents are models using tools in a loop - simonwillison.net",
-      "text": "5 days ago · I was going slightly spare at the fact that every talk at this Anthropic developer conference has used the word \"agents\" dozens of times, but nobody ever stopped to provide …",
-      "url": "https://simonwillison.net/2025/May/22/tools-in-a-loop/"
+      "title": "Strategic Product Proposal: The Future of ChatGPT ...",
+      "text": "16 hours ago · Strategic Product Proposal: The Future of ChatGPT — Affordable Intelligence, Personal AI Continuity and Accelerated Global Integration A sustainable strategy benefiting users, OpenAI, technology partners, and the future of artificial intelligence. Executive Summary OpenAI has an extraordinary opportunity to establish ChatGPT as more than an artificial intelligence application. It has the ...",
+      "url": "https://community.openai.com/t/strategic-product-proposal-the-future-of-chatgpt-affordable-intelligence-personal-ai-continuity-and-accelerated-global-integration/1422557"
     },
     {
       "title": "Feature Request: Improving ChatGPT's Reliability, Product ...",
-      "text": "2 days ago · I am a paying ChatGPT Plus subscriber who actively uses ChatGPT for professional work, business planning, service development, design, and content creation. However, the recurring issues I have experienced have led me to question whether AI is truly ready to be trusted with professional responsibilities. My concerns are not simply about occasional inaccurate responses. They relate to ...",
+      "text": "3 days ago · I am a paying ChatGPT Plus subscriber who actively uses ChatGPT for professional work, business planning, service development, design, and content creation. However, the recurring issues I have experienced have led me to question whether AI is truly ready to be trusted with professional responsibilities. My concerns are not simply about occasional inaccurate responses. They relate to ...",
       "url": "https://community.openai.com/t/feature-request-improving-chatgpts-reliability-product-stability-and-accountability-for-professional-use/1421026"
     },
     {
       "title": "Strategic Product Proposal: OpenAI Companion – Holographic AI ...",
-      "text": "1 day ago · I would like to propose an ambitious new product ecosystem called OpenAI Companion — a next-generation personal AI experience combining ChatGPT’s intelligence, conversational capabilities, memory, personalization, real-time voice interaction, customizable 3D avatars, physical holographic devices, and interactive gaming functionality.",
+      "text": "2 days ago · Affordability should be a major product design consideration. A visually impressive companion device that remains financially inaccessible to most consumers would have limited mass-market potential.",
       "url": "https://community.openai.com/t/strategic-product-proposal-openai-companion-holographic-ai-personalized-3d-avatars-gaming-integration/1421890"
     },
     {
+      "title": "Feedback: ChatGPT's new sparkle icon looks feels Inconsistent ...",
+      "text": "4 days ago · Even though ChatGPT already has its own recognizable logo, I feel like it doesn’t quite fit with the existing branding and makes it look like it’s just lose its identity and became a shadow to another AI product. I’d appreciate it if the UI/UX and product design teams could review this.",
+      "url": "https://community.openai.com/t/feedback-chatgpts-new-sparkle-icon-looks-feels-inconsistent-with-its-existing-brand-identity/1420767"
+    },
+    {
       "title": "Think Before You Generate: Making AI Image Creation More ...",
-      "text": "5 days ago · AI image generation is becoming increasingly accessible, but I think we’re overlooking an important opportunity to reduce its environmental footprint through better product design. A common experience when generating images is having to make several attempts before achieving the desired result. Sometimes the problem is incorrect wording, missing details, an unsuitable layout, typography ...",
+      "text": "6 days ago · AI image generation is becoming increasingly accessible, but I think we’re overlooking an important opportunity to reduce its environmental footprint through better product design. A common experience when generating images is having to make several attempts before achieving the desired result.",
       "url": "https://community.openai.com/t/think-before-you-generate-making-ai-image-creation-more-resource-efficient/1419851"
     },
     {
-      "title": "Feature Request: Organizational Subfolders Within ChatGPT ...",
-      "text": "2 days ago · I use ChatGPT extensively to develop and operate a software company. My primary Project contains numerous conversations spanning software development, customer onboarding, infrastructure, testing, product design, and research. As the number of conversations grows, the flat organizational structure becomes increasingly difficult to navigate. I would like to request: User-created folders and ...",
-      "url": "https://community.openai.com/t/feature-request-organizational-subfolders-within-chatgpt-projects/1421082"
+      "title": "Feature Request: Preserve User-Defined AI Identity and ...",
+      "text": "5 days ago · I believe this deserves attention as a product-design issue. My proposed improvements Persistent Interaction Profile: Allow users to maintain a portable, user-controlled profile containing their preferred conversational style, communication principles, working methods, and established interaction characteristics.",
+      "url": "https://community.openai.com/t/feature-request-preserve-user-defined-ai-identity-and-conversational-continuity-across-model-upgrades/1419973"
     }
   ]
 }
