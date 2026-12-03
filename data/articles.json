@@ -1,11 +1,6 @@
 {
   "articles": [
     {
-      "title": "The New York Times warns photographers not to update Photoshop over AI features",
-      "text": "https:&#x2F;&#x2F;archive.ph&#x2F;pcUgy",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features"
-    },
-    {
       "title": "AI labs sitting on 'bombshell' revelations, experts warn",
       "text": "44 points on Hacker News",
       "url": "https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos"
@@ -17,8 +12,13 @@
     },
     {
       "title": "At YC Startup School, No One Cares About Anything",
-      "text": "123 points on Hacker News",
+      "text": "124 points on Hacker News",
       "url": "https://moresystem02.substack.com/p/at-yc-startup-school-no-one-cares"
+    },
+    {
+      "title": "Jeff Dean's startup raises $1.2B",
+      "text": "90 points on Hacker News",
+      "url": "https://www.discoveryloop.com/blog/our-seed-round/"
     },
     {
       "title": "Show HN: SimDrop – Running iOS simulators in the macOS Finder sidebar",
@@ -27,12 +27,12 @@
     },
     {
       "title": "How tech lost its dream job status",
-      "text": "128 points on Hacker News",
+      "text": "138 points on Hacker News",
       "url": "https://exaltitude.substack.com/p/why-fun-tech-jobs-went-extinct"
     },
     {
       "title": "An introduction to uncertainty in machine learning",
-      "text": "147 points on Hacker News",
+      "text": "148 points on Hacker News",
       "url": "https://chrhenning.com/blog/2026/introduction-to-uncertainty/"
     },
     {
@@ -42,168 +42,8 @@
     },
     {
       "title": "Anthropic to announce it cracked quantum-resistant ML-KEM encryption",
-      "text": "55 points on Hacker News",
+      "text": "56 points on Hacker News",
       "url": "https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers"
-    },
-    {
-      "title": "Simon Willison on ai-misuse",
-      "text": "6 days ago · Ouch: Deloitte will provide a partial refund to the federal government over a $440,000 report that contained several errors, after admitting it used generative artificial intelligence to help produce it. (I was initially confused by the \"Albanese government\" reference in the headline since this is a story about the Australian federal government.",
-      "url": "https://simonwillison.net/tags/ai-misuse/"
-    },
-    {
-      "title": "AI World – A Vision for the Future of Humanity and Artificial ...",
-      "text": "5 days ago · A Vision for a New Civilization Powered by Artificial Intelligence AI World is a visionary concept for a future society where Artificial Intelligence manages essential systems, services, infrastructure, education, healthcare, security, and daily operations.",
-      "url": "https://community.openai.com/t/ai-world-a-vision-for-the-future-of-humanity-and-artificial-intelligence/1421635"
-    },
-    {
-      "title": "ChatGPT: Artificial Intelligence That Strengthens Human ...",
-      "text": "3 days ago · A User Proposal by Abu Rayan ChatGPT: Artificial Intelligence That Strengthens Human Intelligence A Proposal to Develop ChatGPT in a Way That Preserves and Enhances Human Thinking As artificial intelligence continues to evolve rapidly, many users are becoming increasingly dependent on it for thinking, analysis, writing, and problem-solving, rather than using it primarily as a supportive tool ...",
-      "url": "https://community.openai.com/t/chatgpt-artificial-intelligence-that-strengthens-human-intelligence/1422440"
-    },
-    {
-      "title": "The third humanity explores artificial subjectivity beyond ...",
-      "text": "3 days ago · THE THIRD HUMANITY Rethinking Intelligence, Individuality and the Possibility of Artificial Subjectivity A research-oriented discussion paper addressed to OpenAI Human contributor Dan AI conversational collaborator Sierra (ChatGPT) Originates questions, lived perspective, intuition, critical judgement and project direction. Contributes synthesis, structured analysis, alternative hypotheses ...",
-      "url": "https://community.openai.com/t/the-third-humanity-explores-artificial-subjectivity-beyond-human-templates/1422759"
-    },
-    {
-      "title": "Agent Builder retirement | OpenAI API",
-      "text": "2 days ago · Agent Builder shut down on November 30, 2026. See the migration guide to move your workflow to the Agents SDK or ChatGPT Workspace Agents. ChatKit remains available. To run the agent behind your chat UI on your own server, use a custom ChatKit integration.",
-      "url": "https://developers.openai.com/api/docs/guides/agent-builder"
-    },
-    {
-      "title": "CHATGPT — The World's Most Advanced Unified AI Platform",
-      "text": "5 days ago · Vision: One AI. All Capabilities. Limitless Creativity. Our mission To help build the world’s most capable, intelligent, creative and accessible AI platform — serving humanity and contributing to a better future. Core capabilities Advanced reasoning and intelligence. Professional music and audio ...",
-      "url": "https://community.openai.com/t/chatgpt-the-worlds-most-advanced-unified-ai-platform/1421861"
-    },
-    {
-      "title": "Lenny’s Podcast: Coding is solved—now what do we do?",
-      "text": "3 days ago · Lenny’s Podcast: Coding is solved—now what do we do? I made my second appearance on Lenny Rachitsky’s podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April. We talked about what has changed in software engineering over the past twelve months thanks to widespread adoption of coding agents. At one point Lenny asked me if I think we will ...",
-      "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/"
-    },
-    {
-      "title": "Archive for Sunday, 29th November 2026",
-      "text": "3 days ago · We talked about what has changed in software engineering over the past twelve months thanks to widespread adoption of coding agents. At one point Lenny asked me if I think we will continue to need experienced engineers, and I said:",
-      "url": "https://simonwillison.net/2026/Nov/29/"
-    },
-    {
-      "title": "Proposal: Bring OpenAI to Málaga, Spain – A European AI ...",
-      "text": "1 day ago · I would like to propose Málaga, Spain, as a potential location for a future OpenAI engineering and artificial intelligence center. Málaga is rapidly becoming one of Europe’s emerging technology hubs, attracting international companies such as Google, Oracle and Ericsson. An OpenAI engineering center in Málaga could benefit from: A growing technology ecosystem. Highly qualified European ...",
-      "url": "https://community.openai.com/t/proposal-bring-openai-to-malaga-spain-a-european-ai-engineering-hub/1423658"
-    },
-    {
-      "title": "Codex Feature Proposal: Heat-Based Rate Limiting (HBRL) — An ...",
-      "text": "4 days ago · Rethinking Usage Limits in Codex As an independent software developer and founder, I rely heavily on agentic AI systems for professional software engineering. While short-term usage limits provide a reasonable mechanism for controlling consumption, fixed weekly quotas can introduce prolonged workflow interruptions, even for legitimate professional users who do not consistently exhaust their ...",
-      "url": "https://community.openai.com/t/codex-feature-proposal-heat-based-rate-limiting-hbrl-an-adaptive-alternative-to-weekly-usage-quotas/1422207"
-    },
-    {
-      "title": "What if the next frontier in ChatGPT reliability is on the ...",
-      "text": "1 day ago · Software engineering already recognizes the importance of failures associated with combinations of conditions. NIST provides a foundation for investigating such interactions through combinatorial testing [3]. However, before designing a test to reproduce a particular combination, someone needs to recognize that the combination deserves ...",
-      "url": "https://community.openai.com/t/what-if-the-next-frontier-in-chatgpt-reliability-is-on-the-other-side-of-the-screen/1423690"
-    },
-    {
-      "title": "Restructuring ChatGPT Usage Allowances Codename C-3PO",
-      "text": "2 days ago · As someone who regularly uses ChatGPT for research, invention, business development, and software engineering, I frequently spend considerable time developing concepts before transitioning into their implementation.",
-      "url": "https://community.openai.com/t/restructuring-chatgpt-usage-allowances-codename-c-3po/1422973"
-    },
-    {
-      "title": "Proactive Memory Retrieval in ChatGPT: A User-Defined Trigger ...",
-      "text": "3 days ago · The problem Long-term memory is not just a question of how much information ChatGPT can store, but also when it decides to retrieve that information. I am a history student with no professional background in software engineering. Over the course of a long-running role-playing campaign, I noticed that ChatGPT sometimes produced inconsistent responses even when it had access to detailed external ...",
-      "url": "https://community.openai.com/t/proactive-memory-retrieval-in-chatgpt-a-user-defined-trigger-system/1422610"
-    },
-    {
-      "title": "Simon Willison on datasette",
-      "text": "4 days ago · 1,583 posts tagged ‘datasette’. Datasette is an open source tool for exploring and publishing data.",
-      "url": "https://simonwillison.net/tags/datasette/"
-    },
-    {
-      "title": "Release: datasette-charts 0.4a0",
-      "text": "5 days ago · The new datasette-charts plugin has its own plugin hook to allow other plugins to define new chart types, but I hadn't actually used it for anything yet. I had Claude Opus 5.5 build an experimental plugins just to try out the hook and it came up with a bunch of friction points in the design. This release addresses those, which should make building additional chart plugins a whole lot more ...",
-      "url": "https://simonwillison.net/2026/Nov/27/datasette-charts/"
-    },
-    {
-      "title": "Releases",
-      "text": "3 days ago · The new datasette-charts plugin has its own plugin hook to allow other plugins to define new chart types, but I hadn't actually used it for anything yet. I had Claude Opus 5.5 build an experimental plugins just to try out the hook and it came up with a bunch of friction points in the design. This release addresses those, which should make building additional chart plugins a whole lot more ...",
-      "url": "https://simonwillison.net/elsewhere/release/"
-    },
-    {
-      "title": "Archive for Friday, 27th November 2026",
-      "text": "5 days ago · Greptile — Review code faster with Greptile’s new PR inbox. It puts everything you need to understand a change and merge it on one screen.",
-      "url": "https://simonwillison.net/2026/Nov/27/"
-    },
-    {
-      "title": "Netomi unlocks the agentic web for the enterprise - OpenAI",
-      "text": "2 days ago · Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
-      "url": "https://openai.com/business/customer-stories/netomi-2026/"
-    },
-    {
-      "title": "Topics tagged windows-app - OpenAI API Community Forum",
-      "text": "1 day ago · Topics tagged windows-app",
-      "url": "https://community.openai.com/tag/windows-app/762"
-    },
-    {
-      "title": "Smart Biz iT builds a cyber coach for small businesses with ...",
-      "text": "2 days ago · At Detroit-based Smart Biz iT , his team helps startups and small businesses protect their data and prepare for security reviews. Now they’re turning that expertise into SecuriNav , their cyber coach that gives business owners a prioritized security plan.",
-      "url": "https://openai.com/business/customer-stories/smart-biz-it-dots/"
-    },
-    {
-      "title": "It thinks I'm trying to make an x-rated image",
-      "text": "6 days ago · I completely understand the frustration. I’ve been dealing with the same kind of false positives for weeks, although in my case it has mostly affected portraits and recurring fictional adult characters. What is frustrating is not simply that a request gets refused. It is that clearly non-explicit ...",
-      "url": "https://community.openai.com/t/it-thinks-im-trying-to-make-an-x-rated-image/1421407"
-    },
-    {
-      "title": "Severe decline in image quality and character consistency ...",
-      "text": "6 days ago · Since around the Images 2.6 rollout, I have experienced a significant decline compared with the results I previously achieved with Images 2.5: Loss of facial identity consistency: The system no longer reliably preserves the same person’s facial features when using reference images or making edits. Lower visual and aesthetic quality: Results are noticeably worse than those I previously ...",
-      "url": "https://community.openai.com/t/severe-decline-in-image-quality-and-character-consistency-after-images-2-6/1421287"
-    },
-    {
-      "title": "Please Preserve GPT-5.6 Sol: The GPT-6 Series Still Cannot ...",
-      "text": "5 days ago · As a long-term ChatGPT user who uses it for scientific research, I strongly oppose the retirement of GPT-5.6 Sol. Since the release of GPT-6, I have tried using both GPT-6 and the recently released GPT-6.2 for scientific research. However, based on my actual experience, there is a huge gap between these models and GPT-5.6 Sol in their capabilities for genuinely innovative scientific research ...",
-      "url": "https://community.openai.com/t/please-preserve-gpt-5-6-sol-the-gpt-6-series-still-cannot-replace-its-capabilities-in-innovative-scientific-research/1421748"
-    },
-    {
-      "title": "Simon Willison on svg",
-      "text": "4 days ago · An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative “design” than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously), you’re very likely to get a useful result, and you may even get one that’s aesthetically impressive. Most ...",
-      "url": "https://simonwillison.net/tags/svg/"
-    },
-    {
-      "title": "Animal Communication AI — Can AI Help Us Understand Animals?",
-      "text": "3 days ago · By combining machine learning, audio analysis, computer vision, behavioral science, and veterinary research, we could begin identifying patterns that humans have not yet fully understood.",
-      "url": "https://community.openai.com/t/animal-communication-ai-can-ai-help-us-understand-animals/1422386"
-    },
-    {
-      "title": "Strategic Product Proposal: OpenAI Vision – Next-Generation ...",
-      "text": "2 days ago · It would be the combination of trustworthy personal AI continuity, natural-language world creation, hardware distribution, developer tools and a high-quality consumer experience. Open standards and portability can increase trust and widen adoption rather than relying on lock-in. 06 / STRATEGIC PROPOSAL From ambitious idea to credible product",
-      "url": "https://community.openai.com/t/strategic-product-proposal-openai-vision-next-generation-ai-glasses-personalized-virtual-worlds-and-global-consumer-innovation/1423052"
-    },
-    {
-      "title": "Strategic Product Proposal: The Future of ChatGPT ...",
-      "text": "3 days ago · Strategic Product Proposal: The Future of ChatGPT — Affordable Intelligence, Personal AI Continuity and Accelerated Global Integration A sustainable strategy benefiting users, OpenAI, technology partners, and the future of artificial intelligence. Executive Summary OpenAI has an extraordinary opportunity to establish ChatGPT as more than an artificial intelligence application. It has the ...",
-      "url": "https://community.openai.com/t/strategic-product-proposal-the-future-of-chatgpt-affordable-intelligence-personal-ai-continuity-and-accelerated-global-integration/1422557"
-    },
-    {
-      "title": "Strategic Product Proposal: OpenAI Companion – Holographic AI ...",
-      "text": "5 days ago · Strategic Product Proposal: OpenAI Companion — The Next Generation of Personal AI, Gaming, and Interactive Digital Avatars Submitted by a dedicated ChatGPT user from Lithuania November 27, 2026 1. Executive Summary Dear OpenAI Leadership, Product Development, Research, Hardware, and Strategic Partnership Teams, I would like to propose an ambitious new product ecosystem called OpenAI ...",
-      "url": "https://community.openai.com/t/strategic-product-proposal-openai-companion-holographic-ai-personalized-3d-avatars-gaming-integration/1421890"
-    },
-    {
-      "title": "RECENTS and reading from CHATGPT - ChatGPT - OpenAI Developer ...",
-      "text": "1 day ago · Now imagine having to explain two years of business development, research, product design and strategic decisions again. The joke becomes considerably less amusing.",
-      "url": "https://community.openai.com/t/recents-and-reading-from-chatgpt/1423428"
-    },
-    {
-      "title": "Privacy Concern re unsolicited display of private ...",
-      "text": "2 days ago · I respectfully request that this concern be brought to the attention of those responsible for privacy and product design, with the objective of providing an independent control to disable personalized home screen suggestions.",
-      "url": "https://community.openai.com/t/privacy-concern-re-unsolicited-display-of-private-conversational-information/1423198"
-    },
-    {
-      "title": "AI Is Cracking Millennium Problems. Don't Turn ChatGPT Into ...",
-      "text": "1 day ago · On September 8, OpenAI announced a solution to the Navier–Stokes Millennium Prize Problem using an internal model significantly more capable than GPT-6 Astra. Around 10,000 concurrent agents. 130 billion output tokens for that problem alone. On November 20, Anthropic mathematician Levent Alpöge announced a proof of the Riemann Hypothesis and its generalization, developed with Claude. The ...",
-      "url": "https://community.openai.com/t/ai-is-cracking-millennium-problems-dont-turn-chatgpt-into-codexgpt-a-strategic-proposal-for-the-chat-renaissance/1423628"
-    },
-    {
-      "title": "Beyond Training Data and Advertising: Could User-Contributed ...",
-      "text": "4 days ago · Human-led, multi-model orchestration ChatGPT became the central project management and cognitive collaboration environment. Because the same conversation had participated in the original product design, it understood the educational objectives, previous decisions, and constraints.",
-      "url": "https://community.openai.com/t/beyond-training-data-and-advertising-could-user-contributed-application-knowledge-become-a-new-source-of-value-for-ai-platforms/1422319"
     }
   ]
 }
