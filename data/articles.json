@@ -2,18 +2,23 @@
   "articles": [
     {
       "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
-      "text": "327 points on Hacker News",
+      "text": "365 points on Hacker News",
       "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble"
     },
     {
-      "title": "AI labs sitting on 'bombshell' revelations, experts warn",
-      "text": "44 points on Hacker News",
-      "url": "https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos"
+      "title": "Jensen Huang Reportedly Had a Q-Level Nuclear Security Clearance",
+      "text": "32 points on Hacker News",
+      "url": "https://futurism.com/artificial-intelligence/jensen-huang-nuclear-security-clearance-spy"
     },
     {
       "title": "AI enthusiast deletes Linux for a 24KB OS that boots in 74 ms",
       "text": "30 points on Hacker News",
       "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-enthusiast-deletes-linux-to-run-qwen3-on-a-24kb-pure-x86-64-assembly-os-28-000-times-smaller-than-model-system-boots-in-74-milliseconds-runs-llms-up-to-54-percent-faster"
+    },
+    {
+      "title": "Silicon Valley, is this your king?",
+      "text": "30 points on Hacker News",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress"
     },
     {
       "title": "I quit big tech to build with AI",
@@ -36,219 +41,9 @@
       "url": "https://arktype.io/docs/blog/3.0"
     },
     {
-      "title": "Simon Willison on ai",
-      "text": "3 days ago · 2,345 posts tagged ‘ai’. \"AI is whatever hasn't been done yet\"—Larry Tesler",
-      "url": "https://simonwillison.net/tags/ai/"
-    },
-    {
-      "title": "People must remain in control of the future - OpenAI",
-      "text": "4 days ago · Our core belief is that AI should maximize human empowerment and ensure that people remain in control of the future. This is both the reason to keep building AI and the reason to place limits on how capable superintelligence becomes relative to people.",
-      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/"
-    },
-    {
-      "title": "AI Needs Infrastructure, Not Just Intelligence - Use cases ...",
-      "text": "1 day ago · Artificial intelligence is advancing at an extraordinary pace. Companies around the world are investing heavily in increasingly powerful AI models, GPUs, specialized processors, and large-scale data centers.",
-      "url": "https://community.openai.com/t/ai-needs-infrastructure-not-just-intelligence/1424248"
-    },
-    {
-      "title": "The Art of Being Human in the Age of AI - Dots - OpenAI ...",
-      "text": "4 days ago · What if artificial intelligence can never fully understand what it means to be human simply because being human is an art? A person doesn’t always need a motive, a reason, or a backstory to feel or do something.",
-      "url": "https://community.openai.com/t/the-art-of-being-human-in-the-age-of-ai/1423253"
-    },
-    {
-      "title": "OpenAI and AWS expand partnership at re:Invent",
-      "text": "3 days ago · OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
-      "url": "https://openai.com/index/openai-aws-reinvent-2026/"
-    },
-    {
-      "title": "Parenting and artificial intelligence: a guide from ChatGPT ...",
-      "text": "2 days ago · Explore ChatGPT and Internet Sans Crainte’s guide to helping teenagers use artificial intelligence responsibly, with practical advice for families.",
-      "url": "https://openai.com/index/guide-parentalite-ia-chatgpt-internet-sans-crainte/"
-    },
-    {
-      "title": "Joint statement on transition to post-quantum cryptography",
-      "text": "2 days ago · A joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle: We strongly support the guidance issued by the U.S. government urging organizations to move to the algorithms in the National Institute of Standards and Technology (NIST) Post-Quantum ...",
-      "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"
-    },
-    {
-      "title": "Lenny’s Podcast: Coding is solved—now what do we do?",
-      "text": "5 days ago · We talked about what has changed in software engineering over the past twelve months thanks to widespread adoption of coding agents. At one point Lenny asked me if I think we will continue to need experienced engineers, and I said:",
-      "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/"
-    },
-    {
-      "title": "Simon Willison on coding-agents",
-      "text": "5 days ago · The more time I spend working with coding agents, the more convinced I am that they make software engineering even harder. We can do amazing things with them, but unlocking their full potential requires extraordinary discipline and knowledge.",
-      "url": "https://simonwillison.net/tags/coding-agents/"
-    },
-    {
-      "title": "Simon Willison on ai and prompt-injection",
-      "text": "5 days ago · We talked about what has changed in software engineering over the past twelve months thanks to widespread adoption of coding agents. [... 626 words] 11:58 pm / 29th November 2026 / youtube, ai, prompt-injection, generative-ai, llms, podcast-appearances, coding-agents, deep-blue, november-2025-inflection",
-      "url": "https://simonwillison.net/tags/ai+prompt-injection/"
-    },
-    {
-      "title": "Archive for Sunday, 29th November 2026",
-      "text": "5 days ago · We talked about what has changed in software engineering over the past twelve months thanks to widespread adoption of coding agents. [... 626 words] 11:58 pm / youtube, ai, prompt-injection, generative-ai, llms, podcast-appearances, coding-agents, deep-blue, november-2025-inflection ← Saturday, 28th November 2026 Monday, 30th November 2026 →",
-      "url": "https://simonwillison.net/2026/Nov/29/"
-    },
-    {
-      "title": "Archive for Monday, 30th November 2026",
-      "text": "4 days ago · Another extremely specific tool: my Anthropic subscription limits reset every Wednesday at 11am, but Claude Code reports quotas in terms of percentages. I'm currently 72% of the way through my allowance and it's Monday at 2:30pm - so I built this tool to visualize my progress through the week as a percentage that I can compare with my Anthropic allowance.",
-      "url": "https://feeds.simonwillison.net/2026/Nov/30/"
-    },
-    {
-      "title": "Tool: Week Progress",
-      "text": "4 days ago · Another extremely specific tool: my Anthropic subscription limits reset every Wednesday at 11am, but Claude Code reports quotas in terms of percentages. I'm currently 72% of the way through my allowance and it's Monday at 2:30pm - so I built this tool to visualize my progress through the week as a percentage that I can compare with my Anthropic allowance.",
-      "url": "https://simonwillison.net/2026/Nov/30/week-progress/"
-    },
-    {
-      "title": "Simon Willison on anthropic",
-      "text": "1 day ago · 361 posts tagged ‘anthropic’. Anthropic are the AI research company behind Claude.",
-      "url": "https://simonwillison.net/tags/anthropic/"
-    },
-    {
-      "title": "A quote from Josh Dunsterville",
-      "text": "3 days ago · Sponsored by: Greptile — Review code faster with Greptile’s new PR inbox. It puts everything you need to understand a change and merge it on one screen.",
-      "url": "https://simonwillison.net/2026/Dec/1/josh-dunsterville/"
-    },
-    {
-      "title": "2026 – Stratechery by Ben Thompson",
-      "text": "2 days ago · AWS’ big annual announcement was strikingly coherent about how to effectively deliver agentic computing; even better, it came with a new open weights model.",
-      "url": "https://stratechery.com/2026/"
-    },
-    {
-      "title": "Ben Thompson – Stratechery by Ben Thompson",
-      "text": "3 days ago · AWS’ big annual announcement was strikingly coherent about how to effectively deliver agentic computing; even better, it came with a new open weights model. AI software will be fundamentally different than human-written software; the real market opportunity for the frontier labs is in being the ...",
-      "url": "https://stratechery.com/author/stratechery/"
-    },
-    {
-      "title": "Anthropic – Stratechery by Ben Thompson",
-      "text": "3 days ago · Anthropic’s belief in its own commitment to safety gives the company license to aggressively favor its business and even challenge the U.S. government.",
-      "url": "https://stratechery.com/company/anthropic/"
-    },
-    {
-      "title": "Articles – Stratechery by Ben Thompson",
-      "text": "4 days ago · Agentic commerce is misunderstood: the purchase isn’t the point; having a partner who solves problems — and constructs carts — is the future, and Meta’s big opportunity.",
-      "url": "https://stratechery.com/category/articles/"
-    },
-    {
-      "title": "Agentic Commerce and Cart Construction – Stratechery by Ben ...",
-      "text": "4 days ago · Agentic commerce is misunderstood: the purchase isn’t the point; having a partner who solves problems — and constructs carts — is the future, and Meta’s big opportunity.",
-      "url": "https://stratechery.com/2026/agentic-commerce-and-cart-construction/"
-    },
-    {
-      "title": "An Interview With AWS CEO Matt Garman About AWS’s Past and ...",
-      "text": "1 day ago · Good morning, This week’s Stratechery Interview is with AWS CEO Matt Garman. On Tuesday, Garman gave the keynote at AWS re:Invent 2026, AWS’s annual conference in Las Vegas; I wrote about Garman’s keynote yesterday. However, last week, before Thanksgiving, I both had a briefing about most of AWS’s major announcements and recorded this interview. The one thing I did not know about was ...",
-      "url": "https://stratechery.com/2026/an-interview-with-aws-ceo-matt-garman-about-awss-past-and-future/"
-    },
-    {
-      "title": "Netomi unlocks the agentic web for the enterprise - OpenAI",
-      "text": "4 days ago · Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
-      "url": "https://openai.com/business/customer-stories/netomi-2026/"
-    },
-    {
-      "title": "Migrate from OpenAI Evals",
-      "text": "4 days ago · The OpenAI Evals API and dashboard shut down on November 30, 2026. See the deprecation notice for scope and the separate fine-tuning timeline. Recreate an evaluation in Promptfoo Start with a few cases you can score by hand. The Promptfoo CLI quickstart creates a working promptfooconfig.yaml and shows how to run it and view the results. Recover the inputs you already have. Look for exported ...",
-      "url": "https://developers.openai.com/api/docs/guides/evals"
-    },
-    {
-      "title": "Elevated errors in ChatGPT - OpenAI Status",
-      "text": "4 days ago · All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience.",
-      "url": "https://status.openai.com/incidents/01M8Q3A3E2TK4QGQPWT2TBS7YZ"
-    },
-    {
-      "title": "Improve prompts with evaluations | OpenAI API",
-      "text": "4 days ago · Test and improve prompts after the dashboard prompt optimizer shut down.",
-      "url": "https://developers.openai.com/api/docs/guides/prompt-optimizer"
-    },
-    {
-      "title": "Smart Biz iT builds a cyber coach for small businesses with ...",
-      "text": "4 days ago · At Detroit-based Smart Biz iT , his team helps startups and small businesses protect their data and prepare for security reviews. Now they’re turning that expertise into SecuriNav , their cyber coach that gives business owners a prioritized security plan.",
-      "url": "https://openai.com/business/customer-stories/smart-biz-it-dots/"
-    },
-    {
-      "title": "AI Is Cracking Millennium Problems. Don't Turn ChatGPT Into ...",
-      "text": "3 days ago · On September 8, OpenAI announced a solution to the Navier–Stokes Millennium Prize Problem using an internal model significantly more capable than GPT-6 Astra. Around 10,000 concurrent agents. 130 billion output tokens for that problem alone. On November 20, Anthropic mathematician Levent Alpöge announced a proof of the Riemann Hypothesis and its generalization, developed with Claude. The ...",
-      "url": "https://community.openai.com/t/ai-is-cracking-millennium-problems-dont-turn-chatgpt-into-codexgpt-a-strategic-proposal-for-the-chat-renaissance/1423628"
-    },
-    {
-      "title": "Finding and fixing an 18-year-old vulnerability in server ...",
-      "text": "4 days ago · Working with an internal research model, we found and helped patch an 18-year-old vulnerability in EDK II, the open-source project that underpins most server firmware. Here, we explain how the flaw works, who could exploit it, and why the fix could take months to reach deployed machines.",
-      "url": "https://www.anthropic.com/research/server-firmware-vulnerability"
-    },
-    {
-      "title": "Simon Willison on generative-ai",
-      "text": "5 days ago · Random 2,082 posts tagged “generative-ai” Machine learning systems that can generate new content: text, images, audio, video and more.",
-      "url": "https://simonwillison.net/tags/generative-ai/"
-    },
-    {
-      "title": "Simon Willison on podcast-appearances",
-      "text": "5 days ago · I was recently the guest on TWIML—the This Week in Machine Learning & AI podcast. Our episode is titled Supercharging Developer Productivity with ChatGPT and Claude with Simon Willison, and the focus of the conversation was the ways in which I use LLM tools in my day-to-day work as a software developer and product engineer.",
-      "url": "https://simonwillison.net/tags/podcast-appearances/"
-    },
-    {
-      "title": "Feature Request – Quick Explain: Contextual Pop-up Learning ...",
-      "text": "16 hours ago · For example, if I am reading about chatbots and encounter the term “Machine Learning”, I should be able to select those words and instantly understand their meaning in a small pop-up window. This feature would be extremely useful for students, researchers, and anyone using ChatGPT for educational purposes.",
-      "url": "https://community.openai.com/t/feature-request-quick-explain-contextual-pop-up-learning-assistant-for-chatgpt/1424986"
-    },
-    {
-      "title": "“AI Should Be More Than a Chatbot — Let's Build an AI That ...",
-      "text": "16 hours ago · Google Colab: Cloud-based Python and machine-learning experimentation. Google Flow: Creative image and video production. Google Drive, Gmail and Photos: Connected productivity and storage. Anthropic is also making coding agents more practical through Claude Code, with terminal, IDE and other development workflows.",
-      "url": "https://community.openai.com/t/ai-should-be-more-than-a-chatbot-lets-build-an-ai-that-actually-helps-us-get-things-done/1425206"
-    },
-    {
-      "title": "Proposal: A Fair, Transparent, Artist-First AI Art Training ...",
-      "text": "2 days ago · They would not need to reinvent machine learning. They would need to rebuild their training resources using an ethical foundation. 2. Pay artists for their contributions Artists should be able to voluntarily submit individual pieces of artwork in exchange for compensation. For example: An artist submits five paintings.",
-      "url": "https://community.openai.com/t/proposal-a-fair-transparent-artist-first-ai-art-training-program/1424210"
-    },
-    {
-      "title": "With AI by My Side VIII-A — The Ship of Theseus: Design ...",
-      "text": "16 hours ago · shiraganori Human–AI collaboration. AI-assisted drafting and review. How to Read This Series The four F/K/S/I layers describe functions (Part 0); VI-R01 classifies what must survive a migration; VIII-T02 lists five continuity resources. The CAD and dam examples explain why these distinctions matter. Read from “Main Body — For AI Readers” to the end, including references. Abstract ...",
-      "url": "https://community.openai.com/t/with-ai-by-my-side-viii-a-the-ship-of-theseus-design-transfer-and-continuity/1425019"
-    },
-    {
-      "title": "Strategic Product Proposal: OpenAI Vision – Next-Generation ...",
-      "text": "4 days ago · It would be the combination of trustworthy personal AI continuity, natural-language world creation, hardware distribution, developer tools and a high-quality consumer experience.",
-      "url": "https://community.openai.com/t/strategic-product-proposal-openai-vision-next-generation-ai-glasses-personalized-virtual-worlds-and-global-consumer-innovation/1423052"
-    },
-    {
-      "title": "Product News and Updates | OpenAI",
-      "text": "2 days ago · Read the latest OpenAI product news, including releases, announcements, and updates across ChatGPT, Codex, AI models, developer tools, and more",
-      "url": "https://openai.com/news/product-releases/"
-    },
-    {
-      "title": "Delete custom plugin error - Plugins / Actions builders ...",
-      "text": "16 hours ago · Try again”. looking at the developer tools, the related network request returns {\"detail\": {\"type\":\"apps_sdk_error\",\"error_code\":\"conflict\",\"message\":\"App plugin contains independently managed content.\"}} .",
-      "url": "https://community.openai.com/t/delete-custom-plugin-error/1425141"
-    },
-    {
-      "title": "A Serious Complaint About ChatGPT’s Poor Feature Integration ...",
-      "text": "2 days ago · I want this feedback to be taken seriously as a product design and engineering issue, not dismissed as an ordinary support inquiry. I strongly urge OpenAI to review this problem and make meaningful improvements.",
-      "url": "https://community.openai.com/t/a-serious-complaint-about-chatgpt-s-poor-feature-integration-users-should-not-have-to-compensate-for-openai-s-design-limitations/1424077"
-    },
-    {
-      "title": "Beyond Coding Benchmarks: We Need a Model That Combines ...",
-      "text": "2 days ago · I regularly use both ChatGPT and Codex across software development, product design, technical research, and other long-term projects. However, my recent experience with GPT-6.2 Sol, even at xhigh reasoning effort, has reached a point where I no longer consider it a viable collaborator for my daily project work.",
-      "url": "https://community.openai.com/t/beyond-coding-benchmarks-we-need-a-model-that-combines-chatgpts-conversational-intelligence-with-codexs-engineering-capabilities/1423964"
-    },
-    {
-      "title": "Privacy Concern re unsolicited display of private ...",
-      "text": "4 days ago · I respectfully request that this concern be brought to the attention of those responsible for privacy and product design, with the objective of providing an independent control to disable personalized home screen suggestions.",
-      "url": "https://community.openai.com/t/privacy-concern-re-unsolicited-display-of-private-conversational-information/1423198"
-    },
-    {
-      "title": "With AI by My Side I-A — Career Core: Construction ...",
-      "text": "16 hours ago · A job description once asked for experience in control design/product design for powered equipment. Initially, I concluded that I lacked sufficient experience, reading the requirement narrowly as including circuit design and PLC (programmable logic controller) implementation.",
-      "url": "https://community.openai.com/t/with-ai-by-my-side-i-a-career-core-construction-elicitation-and-maturation/1424972"
-    },
-    {
-      "title": "From Possibility to Achievement: An Entrepreneur’s ...",
-      "text": "16 hours ago · The World Wide Web Consortium also recommends involving people with cognitive and learning disabilities throughout product design, development and usability testing. This reflects the curb-cut effect: improvements designed to remove barriers for one population can benefit many others. Accessibility should not be viewed simply as an accommodation.",
-      "url": "https://community.openai.com/t/from-possibility-to-achievement-an-entrepreneur-s-perspective-on-the-future-of-ai/1425082"
-    },
-    {
-      "title": "Wellbeing and AI use: a study of 2,000 Claude users \\ Anthropic",
-      "text": "2 days ago · Learning from people outside Anthropic: In September, we convened a group of outside experts in wellbeing science, product design, faith and wisdom traditions, and health AI governance to discuss wellbeing and how we might measure it, and to evaluate self-determination theory as our starting point.",
-      "url": "https://www.anthropic.com/research/wellbeing-ai-use"
+      "title": "How tech lost its dream job status",
+      "text": "141 points on Hacker News",
+      "url": "https://exaltitude.substack.com/p/why-fun-tech-jobs-went-extinct"
     }
   ]
 }
