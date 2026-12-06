@@ -2,7 +2,7 @@
   "articles": [
     {
       "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
-      "text": "365 points on Hacker News",
+      "text": "371 points on Hacker News",
       "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble"
     },
     {
@@ -11,13 +11,8 @@
       "url": "https://futurism.com/artificial-intelligence/jensen-huang-nuclear-security-clearance-spy"
     },
     {
-      "title": "AI enthusiast deletes Linux for a 24KB OS that boots in 74 ms",
-      "text": "30 points on Hacker News",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-enthusiast-deletes-linux-to-run-qwen3-on-a-24kb-pure-x86-64-assembly-os-28-000-times-smaller-than-model-system-boots-in-74-milliseconds-runs-llms-up-to-54-percent-faster"
-    },
-    {
       "title": "Silicon Valley, is this your king?",
-      "text": "30 points on Hacker News",
+      "text": "31 points on Hacker News",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress"
     },
     {
@@ -26,13 +21,8 @@
       "url": "https://drawsolve.com/blog/building-with-ai"
     },
     {
-      "title": "At YC Startup School, No One Cares About Anything",
-      "text": "124 points on Hacker News",
-      "url": "https://moresystem02.substack.com/p/at-yc-startup-school-no-one-cares"
-    },
-    {
       "title": "Jeff Dean's startup raises $1.2B",
-      "text": "110 points on Hacker News",
+      "text": "111 points on Hacker News",
       "url": "https://www.discoveryloop.com/blog/our-seed-round/"
     },
     {
@@ -41,9 +31,9 @@
       "url": "https://arktype.io/docs/blog/3.0"
     },
     {
-      "title": "How tech lost its dream job status",
-      "text": "141 points on Hacker News",
-      "url": "https://exaltitude.substack.com/p/why-fun-tech-jobs-went-extinct"
+      "title": "Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
+      "text": "103 points on Hacker News",
+      "url": "https://kidger.site/thoughts/just-know-stuff/"
     }
   ]
 }
