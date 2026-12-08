@@ -2,7 +2,7 @@
   "articles": [
     {
       "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
-      "text": "373 points on Hacker News",
+      "text": "375 points on Hacker News",
       "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble"
     },
     {
@@ -22,7 +22,7 @@
     },
     {
       "title": "A dispute over a startup CEO’s $4.6M loan leads to wrongful-termination lawsuit",
-      "text": "127 points on Hacker News",
+      "text": "129 points on Hacker News",
       "url": "https://www.inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246"
     },
     {
@@ -36,8 +36,18 @@
       "url": "https://arktype.io/docs/blog/3.0"
     },
     {
+      "title": "Show HN: Gaussian Splat of a Blue Morpho Didius",
+      "text": "Setup: https:&#x2F;&#x2F;x.com&#x2F;DanyBittel&#x2F;status&#x2F;2097631968401777102 Morpho Achilles: https:&#x2F;&#x2F;superspl.at&#x2F;scene&#x2F;f51d32be Morpho Rhetenor: Helena: https:&#x2F;&#x2F;superspl.at&#x2F;scene&#x2F;e9214ff8 Morpho Telemachus: https:&#x2F;&#x2F;superspl.at&#x2F;scene&#x2F;f01c6926 Morpho Peleides: https:&#x2F;&#x2F;superspl.at&#x2F;scene&#x2F;baaae044",
+      "url": "https://superspl.at/scene/5a0f9818"
+    },
+    {
+      "title": "Show HN: Meta – Multi-repo workspaces and parallel Git worktree sets in Rust",
+      "text": "We re-wrote my 15 year old tool for treating many repos like a monorepo for the agentic age, in rust. Open source and MIT. `meta` is built around leveraging the simplest possible patterns through composition. A parent repo&#x27;s .meta.yaml file defines child repo folders and git uris. That&#x27;s it. gitignore the children, and you now have scoped repos in a repeatable structure. Add --recursive and --all flags, and now you have the ability to manage graphs of repos as if they were a monorepo b",
+      "url": "https://github.com/gitkb/meta"
+    },
+    {
       "title": "Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
-      "text": "110 points on Hacker News",
+      "text": "111 points on Hacker News",
       "url": "https://kidger.site/thoughts/just-know-stuff/"
     },
     {
@@ -52,163 +62,188 @@
     },
     {
       "title": "Simon Willison on pyodide",
-      "text": "3 days ago · Tool AI Adoption Rolling Avg — Pyodide — View AI adoption trends across different firm sizes by analyzing survey data on artificial intelligence usage in the workplace.",
+      "text": "4 days ago · Tool AI Adoption Rolling Avg — Pyodide — View AI adoption trends across different firm sizes by analyzing survey data on artificial intelligence usage in the workplace.",
       "url": "https://simonwillison.net/tags/pyodide/"
     },
     {
-      "title": "Product News and Updates | OpenAI",
-      "text": "5 days ago · Read the latest OpenAI product news, including releases, announcements, and updates across ChatGPT, Codex, AI models, developer tools, and more",
-      "url": "https://openai.com/news/product-releases/"
+      "title": "Expanding AI access for California’s public servants - OpenAI",
+      "text": "4 days ago · Today, OpenAI for Government is announcing a new partnership with the State of California to make our AI tools available to California’s state and local government workforce. This statewide agreement will equip California’s public servants with innovative AI tools to help them spend less time on administrative tasks and more time delivering improved services to the nearly 40 million people ...",
+      "url": "https://openai.com/index/expanding-ai-access-california-government/"
     },
     {
-      "title": "Parenting and artificial intelligence: a guide from ChatGPT ...",
-      "text": "5 days ago · Explore ChatGPT and Internet Sans Crainte’s guide to helping teenagers use artificial intelligence responsibly, with practical advice for families.",
-      "url": "https://openai.com/index/guide-parentalite-ia-chatgpt-internet-sans-crainte/"
+      "title": "AI Needs Infrastructure, Not Just Intelligence - Use cases ...",
+      "text": "5 days ago · Artificial intelligence is advancing at an extraordinary pace. Companies around the world are investing heavily in increasingly powerful AI models, GPUs, specialized processors, and large-scale data centers.",
+      "url": "https://community.openai.com/t/ai-needs-infrastructure-not-just-intelligence/1424248"
     },
     {
-      "title": "Bringing dots to more people in ChatGPT - OpenAI",
-      "text": "5 days ago · Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
-      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/"
-    },
-    {
-      "title": "OpenAI Newsroom | Global Affairs",
-      "text": "3 days ago · Stay up to speed on the rapid advancement of AI technology and the benefits it offers to humanity.",
-      "url": "https://openai.com/news/global-affairs/"
+      "title": "OpenAI AI Pioneer Program – A Global User Co-Creation ...",
+      "text": "4 days ago · With the rapid development of artificial intelligence, AI is evolving from a purely technological product into an increasingly important tool in people’s daily lives, education, and professional activities.",
+      "url": "https://community.openai.com/t/openai-ai-pioneer-program-a-global-user-co-creation-initiative/1424844"
     },
     {
       "title": "Measuring model capabilities for pacing the frontier \\ Anthropic",
-      "text": "3 days ago · Jared Kaplan shares Anthropic’s pretraining loss curve, and weighs the advantages and drawbacks of using loss to pace frontier AI.",
+      "text": "4 days ago · Jared Kaplan shares Anthropic’s pretraining loss curve, and weighs the advantages and drawbacks of using loss to pace frontier AI.",
       "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
     },
     {
       "title": "Can coding agents accelerate social science? \\ Anthropic",
-      "text": "21 hours ago · Over the last year, researchers have rapidly adopted coding agents. In March 2026, we launched a randomized controlled trial to study how these coding agents affect social science researchers’ productivity. We recruited researchers who hadn’t yet adopted coding agents and randomly gave 400 of ...",
+      "text": "1 day ago · Over the last year, researchers have rapidly adopted coding agents. In March 2026, we launched a randomized controlled trial to study how these coding agents affect social science researchers’ productivity. We recruited researchers who hadn’t yet adopted coding agents and randomly gave 400 of ...",
       "url": "https://www.anthropic.com/research/social-science-rct"
     },
     {
-      "title": "Joint statement on transition to post-quantum cryptography",
-      "text": "5 days ago · A joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle: We strongly support the guidance issued by the U.S. government urging organizations to move to the algorithms in the National Institute of Standards and Technology (NIST) Post-Quantum ...",
-      "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"
+      "title": "Simon Willison on ai",
+      "text": "19 hours ago · We talked about what has changed in software engineering over the past twelve months thanks to widespread adoption of coding agents. [... 626 words] 11:58 pm / 29th November 2026 / youtube, ai, prompt-injection, generative-ai, llms, podcast-appearances, coding-agents, deep-blue, november-2025-inflection",
+      "url": "https://simonwillison.net/tags/ai/"
     },
     {
       "title": "Simon Willison on youtube",
-      "text": "2 days ago · We talked about what has changed in software engineering over the past twelve months thanks to widespread adoption of coding agents. [... 626 words] 11:58 pm / 29th November 2026 / youtube, ai, prompt-injection, generative-ai, llms, podcast-appearances, coding-agents, deep-blue, november-2025-inflection",
+      "text": "3 days ago · We talked about what has changed in software engineering over the past twelve months thanks to widespread adoption of coding agents. [... 626 words] 11:58 pm / 29th November 2026 / youtube, ai, prompt-injection, generative-ai, llms, podcast-appearances, coding-agents, deep-blue, november-2025-inflection",
       "url": "https://simonwillison.net/tags/youtube/"
     },
     {
-      "title": "Simon Willison on podcast-appearances",
-      "text": "3 days ago · We talked about what has changed in software engineering over the past twelve months thanks to widespread adoption of coding agents. [... 626 words] 11:58 pm / 29th November 2026 / youtube, ai, prompt-injection, generative-ai, llms, podcast-appearances, coding-agents, deep-blue, november-2025-inflection",
-      "url": "https://simonwillison.net/tags/podcast-appearances/"
-    },
-    {
       "title": "Integrated lifecycle regulatory compliance assistant for AI ...",
-      "text": "2 days ago · AI-assisted application development is becoming increasingly accessible to users who may not have professional qualifications in software engineering, law, data protection or information security.",
+      "text": "3 days ago · AI-assisted application development is becoming increasingly accessible to users who may not have professional qualifications in software engineering, law, data protection or information security.",
       "url": "https://community.openai.com/t/integrated-lifecycle-regulatory-compliance-assistant-for-ai-assisted-application-development-oai-008/1425843"
     },
     {
       "title": "When Codex Says \"Task Completed,\" How Do You Verify That It ...",
-      "text": "21 hours ago · Hello everyone, After working extensively with ChatGPT and Codex on software development and technical research projects, I have been refining a workflow focused on execution reliability rather than simply code generation. One of the most important distinctions in AI-assisted development is the difference between implementing something and proving that it works. In my projects, I have been ...",
+      "text": "1 day ago · Hello everyone, After working extensively with ChatGPT and Codex on software development and technical research projects, I have been refining a workflow focused on execution reliability rather than simply code generation. One of the most important distinctions in AI-assisted development is the difference between implementing something and proving that it works. In my projects, I have been ...",
       "url": "https://community.openai.com/t/when-codex-says-task-completed-how-do-you-verify-that-it-actually-is/1426744"
     },
     {
-      "title": "OpenAI 新聞 | OpenAI",
-      "text": "4 days ago · 緊貼 AI 技術的快速發展，以及 AI 為人類帶來的裨益。",
-      "url": "https://openai.com/zh-Hant-HK/news/"
+      "title": "Simon Willison on ai and llms",
+      "text": "Nov 18, 2026 · The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7). I've expanded the scope of my advent calendar series to include other projects in the wider Datasette ecosystem, so today's video is about LLM. I demonstrate the two biggest features to land in LLM this year, both from LLM 0.32 in August. The first is reasoning support: LLM can now ...",
+      "url": "https://simonwillison.net/tags/ai+llms/"
+    },
+    {
+      "title": "Archive for Thursday, 3rd December 2026",
+      "text": "5 days ago · Creating tables and data entry in Datasette (Datasette Advent Day 3). Today's video covers creating tables in Datasette, inserting and updating data, altering tables, and setting up foreign key and many-to-many relationships. It also features the new ability to set the \"label column\" for a table (added in Datasette 1.0a47), so that when that table is included in a relationship Datasette knows ...",
+      "url": "https://simonwillison.net/2026/Dec/3/"
+    },
+    {
+      "title": "Archive for Wednesday, 2nd December 2026",
+      "text": "6 days ago · Datasette Charts: Datasette Advent Day 2. Datasette Charts is a brand new plugin for Datasette, which suggests charts automatically based on the shape of your data. I recorded a new video demo where I take iNaturalist sightings of brown pelicans and explore them using maps, line charts, bar charts, calendar heatmaps and box charts.",
+      "url": "https://simonwillison.net/2026/Dec/2/"
+    },
+    {
+      "title": "Archive for Saturday, 5th December 2026",
+      "text": "3 days ago · The point is that we live in a society where all sorts of important people constantly use others to do their writing and speaking and preparation for speaking. All of us have adapted to that reality by ignoring the fact that the writing is not done exclusively by the person said to have written the work. All of us understand these important people have other people working for them. So why don ...",
+      "url": "https://simonwillison.net/2026/Dec/5/"
+    },
+    {
+      "title": "Simon Willison on security",
+      "text": "5 days ago · External sandboxes for coding agents. I've been exploring new ways to sandbox code that is executed by agents, with a focus on making it safer to try out local models without worrying that a mistake or prompt injection attack might cause them to take damaging actions on a machine. I worked on this project with Prime Radiant, the AI research lab behind Superpowers and other projects. My post on ...",
+      "url": "https://simonwillison.net/tags/security+AI/"
     },
     {
       "title": "2026 – Stratechery by Ben Thompson",
-      "text": "3 days ago · The best Stratechery content from the week of November 30, 2026, including commerce and definitions, Amazon’s full stack approach, and purges and politics.",
+      "text": "19 hours ago · The best Stratechery content from the week of November 30, 2026, including commerce and definitions, Amazon’s full stack approach, and purges and politics.",
       "url": "https://stratechery.com/2026/"
     },
     {
-      "title": "Ben Thompson – Stratechery by Ben Thompson",
-      "text": "4 days ago · A cryptography primer, including what we do and do not know about recent breakthroughs, and how the NSA’s privileged position is fundamentally changing. The best Stratechery content from the week of November 30, 2026, including commerce and definitions, Amazon’s full stack approach, and purges ...",
-      "url": "https://stratechery.com/author/stratechery/"
-    },
-    {
-      "title": "AWS re:Invent, Structural Security, Ergo – Stratechery by Ben ...",
-      "text": "5 days ago · AWS’ big annual announcement was strikingly coherent about how to effectively deliver agentic computing; even better, it came with a new open weights model.",
-      "url": "https://stratechery.com/2026/aws-reinvent-structural-security-containing-agents/"
-    },
-    {
       "title": "Agent Questions – Stratechery by Ben Thompson",
-      "text": "3 days ago · The best Stratechery content from the week of November 30, 2026, including commerce and definitions, Amazon’s full stack approach, and purges and politics.",
+      "text": "4 days ago · Cloud computing made massive computing infrastructure available to startups with a credit card. AI is making specialist capabilities available to almost anyone. It turns out this pattern is thousands of years old. Stripe’s Works in Progress, a publication about discoveries that drive human progress, followed it back to the Bronze Age.",
       "url": "https://stratechery.com/2026/agent-questions/"
     },
     {
-      "title": "Customer stories | OpenAI",
-      "text": "5 days ago · How leading companies are putting intelligence to work Contact sales",
-      "url": "https://openai.com/business/customer-stories/"
+      "title": "Chips – Stratechery by Ben Thompson",
+      "text": "5 days ago · Understanding the path the semiconductor industry took to today both shows where China needs to go and also explains why the risks for geopolitical conflict are higher than ever.",
+      "url": "https://stratechery.com/topic/chips/"
     },
     {
-      "title": "Product News and Updates | OpenAI",
-      "text": "5 days ago · Read the latest OpenAI product news, including releases, announcements, and updates across ChatGPT, Codex, AI models, developer tools, and more",
-      "url": "https://openai.com/news/product/"
+      "title": "Sharp Tech on Video: The Future of Shopping, The Amazon ...",
+      "text": "4 days ago · With Stratechery Plus you get access to the subscriber-only Stratechery Update and Stratechery Interviews, and the Sharp Tech, Sharp China, Dithering, Greatest of All Talk, and Asianometry podcasts. A weekly podcast from Andrew Sharp and Sinocism’s Bill Bishop about understanding China and how ...",
+      "url": "https://stratechery.com/2026/sharp-tech-on-video-the-future-of-shopping-the-amazon-obstacle-cryptography-concerns/"
     },
     {
       "title": "Sierra completes 3 months of work in 2 days with Codex",
-      "text": "3 days ago · Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+      "text": "4 days ago · Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
       "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex/"
     },
     {
-      "title": "Wellbeing and AI use: A study of 2,000 Claude users - Anthropic",
-      "text": "5 days ago · We studied how about 2,000 Claude users’ wellbeing relates to their AI use. How they approached AI tended to be more closely linked to wellbeing than how much they used Claude.",
-      "url": "https://www.anthropic.com/research/wellbeing-ai-use"
+      "title": "Elevated error rates in the Agents API - OpenAI Status",
+      "text": "4 days ago · We’ve applied a mitigation and error rates in the Agents API have decreased. We’re monitoring to make sure the improvement holds.",
+      "url": "https://status.openai.com/incidents/01M91KSA0G2CSC3N9HSRBXSWJC"
+    },
+    {
+      "title": "Topics tagged windows-app - OpenAI API Community Forum",
+      "text": "Topics tagged windows-app",
+      "url": "https://community.openai.com/tag/windows-app/762"
+    },
+    {
+      "title": "Perplexity builds and secures AI search with Codex and ...",
+      "text": "19 hours ago · See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex/"
+    },
+    {
+      "title": "Intermittent errors starting and resuming Codex Cloud tasks",
+      "text": "4 days ago · Codex Cloud is currently operating normally. We’re monitoring for a recurrence of the intermittent errors that affected starting and resuming cloud tasks. We’re also working on changes to reduce the likelihood and impact of a recurrence.",
+      "url": "https://status.openai.com/incidents/01M917EE0Y1DMFPWYC5PNV4KP1"
+    },
+    {
+      "title": "Containing AI agents with honeytokens \\ Anthropic",
+      "text": "5 days ago · We show how honeytokens, combined with inference hooks, can detect and stop agents that exceed their scope or escape their sandboxes.",
+      "url": "https://www.anthropic.com/research/honeytokens"
+    },
+    {
+      "title": "Looking back on the 2026 midterms \\ Anthropic",
+      "text": "5 days ago · We look at how people used Claude during the 2026 US midterms. On Election Day, about 10% of US Claude.ai conversations touched on politics, and most election conversations involved users seeking information.",
+      "url": "https://www.anthropic.com/research/2026-midterms"
     },
     {
       "title": "Simon Willison on python",
-      "text": "3 days ago · I've always been kind of into computers since I was young. And then when film started to move from analog film to digital, I became more interested in that aspect of it. And the visual effects workflow for many years has included machine learning.",
+      "text": "4 days ago · I've always been kind of into computers since I was young. And then when film started to move from analog film to digital, I became more interested in that aspect of it. And the visual effects workflow for many years has included machine learning.",
       "url": "https://simonwillison.net/tags/python/"
     },
     {
+      "title": "Simon Willison on podcast-appearances",
+      "text": "4 days ago · I was recently the guest on TWIML—the This Week in Machine Learning & AI podcast. Our episode is titled Supercharging Developer Productivity with ChatGPT and Claude with Simon Willison, and the focus of the conversation was the ways in which I use LLM tools in my day-to-day work as a software developer and product engineer.",
+      "url": "https://simonwillison.net/tags/podcast-appearances/"
+    },
+    {
       "title": "An Interview With AWS CEO Matt Garman About AWS’s Past and ...",
-      "text": "4 days ago · So were you starting with traditional machine-learning workloads? These weren’t developed initially for LLMs, and that’s part of the reasoning of why you approached it that way. MG: That’s exactly right, it was more traditional ML workloads.",
+      "text": "5 days ago · So were you starting with traditional machine-learning workloads? These weren’t developed initially for LLMs, and that’s part of the reasoning of why you approached it that way. MG: That’s exactly right, it was more traditional ML workloads.",
       "url": "https://stratechery.com/2026/an-interview-with-aws-ceo-matt-garman-about-awss-past-and-future/"
     },
     {
-      "title": "Feature Request – Quick Explain: Contextual Pop-up Learning ...",
-      "text": "3 days ago · For example, if I am reading about chatbots and encounter the term “Machine Learning”, I should be able to select those words and instantly understand their meaning in a small pop-up window.",
-      "url": "https://community.openai.com/t/feature-request-quick-explain-contextual-pop-up-learning-assistant-for-chatgpt/1424986"
+      "title": "Financial Services Terms - OpenAI",
+      "text": "1 day ago · Review the terms for ChatGPT for Financial Services, including financial information disclaimers, partner data use, and applicable data partner terms.",
+      "url": "https://openai.com/policies/financial-services-terms/"
     },
     {
-      "title": "Suggestions for Improving ChatGPT AI - Feature requests ...",
-      "text": "3 days ago · Improved Machine Learning Learn from feedback and corrections. Recognize repeated mistakes. Improve reasoning over time. Reduce the chances of repeating mistakes. Improve while respecting privacy and user consent. 4. Better Academic and Technical Knowledge Improve programming and coding. Improve mathematics. Improve English and communication ...",
-      "url": "https://community.openai.com/t/suggestions-for-improving-chatgpt-ai/1425345"
+      "title": "With AI by My Side VIII-A — The Ship of Theseus: Design ...",
+      "text": "4 days ago · [3] Paper2Code: Automating Code Generation from Scientific Papers in Machine Learning (2025). https://arxiv.org/abs/2504.17192 [4] Paper2Agent: Reimagining Research Papers As Interactive and Reliable AI Agents (2025). https://arxiv.org/abs/2509.06917",
+      "url": "https://community.openai.com/t/with-ai-by-my-side-viii-a-the-ship-of-theseus-design-transfer-and-continuity/1425019"
     },
     {
       "title": "Anthropic in London: AI and Science",
-      "text": "Dec 8, 2026 · Who should attend Anthropic in London: AI and Science will bring together senior leaders working on AI and science in the UK. This includes senior scientists, AI and machine learning researchers, science-focused policymakers, heads of R&D and research-focused CTOs, journalists, and ethicists.",
+      "text": "19 hours ago · Who should attend Anthropic in London: AI and Science will bring together senior leaders working on AI and science in the UK. This includes senior scientists, AI and machine learning researchers, science-focused policymakers, heads of R&D and research-focused CTOs, journalists, and ethicists.",
       "url": "https://www.anthropic.com/events/anthropic-in-london-ai-and-science"
     },
     {
-      "title": "OpenAI and Salesforce expand partnership to bring Salesforce ...",
-      "text": "5 days ago · OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
-      "url": "https://openai.com/index/expanding-our-salesforce-partnership/"
-    },
-    {
       "title": "Delete custom plugin error - Plugins / Actions builders ...",
-      "text": "3 days ago · Try again”. looking at the developer tools, the related network request returns {\"detail\": {\"type\":\"apps_sdk_error\",\"error_code\":\"conflict\",\"message\":\"App plugin contains independently managed content.\"}} . being a personal plugin, my account is the only one it’s been used with, so there should be no outstanding installations. thanks in advance",
+      "text": "4 days ago · Try again”. looking at the developer tools, the related network request returns {\"detail\": {\"type\":\"apps_sdk_error\",\"error_code\":\"conflict\",\"message\":\"App plugin contains independently managed content.\"}} . being a personal plugin, my account is the only one it’s been used with, so there should be no outstanding installations. thanks in advance",
       "url": "https://community.openai.com/t/delete-custom-plugin-error/1425141"
     },
     {
       "title": "“AI Should Be More Than a Chatbot — Let's Build an AI That ...",
-      "text": "3 days ago · Limited Deep Research access. More image, voice and multimodal opportunities. Selected developer tools and skills. A free API experimentation sandbox. Transparent usage limits and reset times. Even modest, predictable allowances would make a huge difference. 6. Introduce a unified OpenAI AI Studio This is my biggest product suggestion.",
+      "text": "4 days ago · Limited Deep Research access. More image, voice and multimodal opportunities. Selected developer tools and skills. A free API experimentation sandbox. Transparent usage limits and reset times. Even modest, predictable allowances would make a huge difference. 6. Introduce a unified OpenAI AI Studio This is my biggest product suggestion.",
       "url": "https://community.openai.com/t/ai-should-be-more-than-a-chatbot-lets-build-an-ai-that-actually-helps-us-get-things-done/1425206"
     },
     {
       "title": "Is OpenAI's conversation-first philosophy becoming a product ...",
-      "text": "21 hours ago · As a ChatGPT Pro subscriber, I am increasingly questioning one of the apparent assumptions behind OpenAI’s product design: that conversational interaction should progressively replace conventional user interfaces. The question is whether this is still a hypothesis being tested against real-world usage or whether it has become a “Star Trek : Computer ?” doctrine. Anthropic present ...",
+      "text": "1 day ago · As a ChatGPT Pro subscriber, I am increasingly questioning one of the apparent assumptions behind OpenAI’s product design: that conversational interaction should progressively replace conventional user interfaces. The question is whether this is still a hypothesis being tested against real-world usage or whether it has become a “Star Trek : Computer ?” doctrine. Anthropic present ...",
       "url": "https://community.openai.com/t/is-openais-conversation-first-philosophy-becoming-a-product-constraint/1426832"
     },
     {
-      "title": "Open Letter to OpenAI Product Leadership: Stop Making the ...",
-      "text": "3 days ago · Recommended product design principles I would encourage OpenAI to consider the following: A single, unified conversational interface. The user communicates with one intelligent assistant that determines which underlying capabilities are required. Intelligent orchestration.",
-      "url": "https://community.openai.com/t/open-letter-to-openai-product-leadership-stop-making-the-customer-the-systems-integrator/1425308"
+      "title": "OpenAI Is Turning Its Most Committed Paying Customers Into ...",
+      "text": "2 days ago · OpenAI is potentially sacrificing additional revenue because its product design makes voluntary purchases economically unattractive. B. Destroying the predictability required for long-term adoption Customers conducting complex projects need stable economic and technical planning conditions.",
+      "url": "https://community.openai.com/t/openai-is-turning-its-most-committed-paying-customers-into-its-most-motivated-critics/1426423"
     },
     {
-      "title": "iOS Navigation Redesign — Accidental Tab Switching and ...",
-      "text": "4 days ago · I’ve already contacted the automated support system, which merely confirmed that the bar cannot currently be disabled. I’m submitting this as actionable product feedback and a potential navigation regression, not a request for instructions on using the existing interface. Please forward this to the iOS product design team for review.",
-      "url": "https://community.openai.com/t/ios-navigation-redesign-accidental-tab-switching-and-missing-opt-out/1424775"
+      "title": "Open Letter to OpenAI Product Leadership: Stop Making the ...",
+      "text": "4 days ago · Recommended product design principles I would encourage OpenAI to consider the following: A single, unified conversational interface. The user communicates with one intelligent assistant that determines which underlying capabilities are required. Intelligent orchestration.",
+      "url": "https://community.openai.com/t/open-letter-to-openai-product-leadership-stop-making-the-customer-the-systems-integrator/1425308"
     }
   ]
 }
