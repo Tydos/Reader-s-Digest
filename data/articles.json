@@ -1,39 +1,24 @@
 {
   "articles": [
     {
-      "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
-      "text": "375 points on Hacker News",
-      "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble"
-    },
-    {
-      "title": "Jensen Huang Reportedly Had a Q-Level Nuclear Security Clearance",
-      "text": "33 points on Hacker News",
-      "url": "https://futurism.com/artificial-intelligence/jensen-huang-nuclear-security-clearance-spy"
-    },
-    {
-      "title": "Silicon Valley, is this your king?",
-      "text": "31 points on Hacker News",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress"
-    },
-    {
-      "title": "I quit big tech to build with AI",
-      "text": "Author here. I’m a career mechanical&#x2F;product-design engineer (23 years in hardware, first real software build) who left Big Tech in April to build a first-principles engineering physics engine solo with coding agents (LLMs formulate symbolic residual equations R(x) = 0), and an independent deterministic solver handles all the math and goal-seeking. Across 1,000+ sessions, ~300k LOC, and a test suite ~75% the size of the product, the most surprising part was Week 2: newer frontier models obs",
-      "url": "https://drawsolve.com/blog/building-with-ai"
-    },
-    {
       "title": "A dispute over a startup CEO’s $4.6M loan leads to wrongful-termination lawsuit",
       "text": "130 points on Hacker News",
       "url": "https://www.inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246"
     },
     {
+      "title": "GPT-6.3 Astra",
+      "text": "https:&#x2F;&#x2F;x.com&#x2F;ArtificialAnlys&#x2F;status&#x2F;2131467792155312418",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+    },
+    {
+      "title": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
+      "text": "https:&#x2F;&#x2F;x.com&#x2F;0x0SojalSec&#x2F;status&#x2F;2131363096803586440 https:&#x2F;&#x2F;x.com&#x2F;frenlick&#x2F;status&#x2F;2131201312100688370 https:&#x2F;&#x2F;cybernews.com&#x2F;security&#x2F;nightmare-eclipse-abdelhamid-...",
+      "url": "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/"
+    },
+    {
       "title": "Show HN: Gaussian Splat of a Blue Morpho Didius",
       "text": "Setup: https:&#x2F;&#x2F;x.com&#x2F;DanyBittel&#x2F;status&#x2F;2097631968401777102 Morpho Achilles: https:&#x2F;&#x2F;superspl.at&#x2F;scene&#x2F;f51d32be Morpho Rhetenor: Helena: https:&#x2F;&#x2F;superspl.at&#x2F;scene&#x2F;e9214ff8 Morpho Telemachus: https:&#x2F;&#x2F;superspl.at&#x2F;scene&#x2F;f01c6926 Morpho Peleides: https:&#x2F;&#x2F;superspl.at&#x2F;scene&#x2F;baaae044",
       "url": "https://superspl.at/scene/5a0f9818"
-    },
-    {
-      "title": "HashiCorp has identified unauthorized access within the Terraform Cloud",
-      "text": "46 points on Hacker News",
-      "url": "https://status.hashicorp.com/incidents/01M9DS6RZCX399J3JDHHHVJ65W"
     },
     {
       "title": "Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
@@ -54,161 +39,6 @@
       "title": "Intel confirms hyper-threading flaw across multiple CPU generations",
       "text": "https:&#x2F;&#x2F;edc.intel.com&#x2F;content&#x2F;www&#x2F;us&#x2F;en&#x2F;design&#x2F;ipla&#x2F;software... https:&#x2F;&#x2F;edc.intel.com&#x2F;content&#x2F;www&#x2F;us&#x2F;en&#x2F;design&#x2F;products&#x2F;plat... https:&#x2F;&#x2F;edc.intel.com&#x2F;content&#x2F;www&#x2F;us&#x2F;en&#x2F;design&#x2F;products&#x2F;plat... https:&#x2F;&#x2F;edc.intel.com&#x2F;content&#x2F;www&#x2F;us&#x2F;en&#x2F;design&#x2F;products&#x2F;plat...",
       "url": "https://www.techpowerup.com/355512/intel-confirms-hyper-threading-flaw-across-multiple-cpu-generations-no-fix-planned"
-    },
-    {
-      "title": "Artificial intelligence - Wikipedia",
-      "text": "Artificial intelligence (AI) is the capability of computational systems to perform tasks typically associated with human intelligence, such as learning, reasoning, problem-solving, perception, and decision-making.",
-      "url": "https://en.wikipedia.org/wiki/Artificial_intelligence"
-    },
-    {
-      "title": "Artificial intelligence (AI) | Definition, Examples, Types ...",
-      "text": "2 days ago · artificial intelligence (AI), the ability of a digital computer or computer-controlled robot to perform tasks commonly associated with intelligent beings.",
-      "url": "https://www.britannica.com/technology/artificial-intelligence"
-    },
-    {
-      "title": "What is artificial intelligence (AI)? - IBM",
-      "text": "Nov 23, 2026 · Artificial intelligence (AI) is technology that enables computers and machines to simulate human learning, comprehension, problem solving, decision-making, creativity and autonomy.",
-      "url": "https://www.ibm.com/think/topics/artificial-intelligence"
-    },
-    {
-      "title": "What is Artificial Intelligence (AI)? | Databricks Blog",
-      "text": "Artificial intelligence (AI) is a branch of computer science that lets machines perform tasks that normally require human intelligence, like learning, reasoning, problem-solving, recognizing patterns and making decisions.",
-      "url": "https://www.databricks.com/blog/what-is-artificial-intelligence"
-    },
-    {
-      "title": "What Is Artificial Intelligence? Definition, Uses, and Types",
-      "text": "Oct 7, 2026 · What is artificial intelligence? Artificial intelligence (AI) is the theory and development of computer systems capable of performing tasks that historically required human intelligence, such as recognizing speech, making decisions, and identifying patterns.",
-      "url": "https://www.coursera.org/articles/what-is-artificial-intelligence"
-    },
-    {
-      "title": "Artificial Intelligence (AI): What It Is, How It Works, Types,...",
-      "text": "Jun 30, 2026 · What Is Artificial Intelligence (AI)? Artificial intelligence (AI) combines data, algorithms, and computing power to mimic or augment human thinking and problem-solving.",
-      "url": "https://www.investopedia.com/terms/a/artificial-intelligence-ai.asp"
-    },
-    {
-      "title": "AI fundamentals | OpenAI",
-      "text": "Apr 10, 2026 · What is AI? Artificial intelligence (AI) is a broad category of software that can recognize patterns, learn from data, and produce useful outputs.",
-      "url": "https://openai.com/academy/what-is-ai/"
-    },
-    {
-      "title": "Software engineering - Wikipedia",
-      "text": "Software engineering is an engineering discipline that is concerned with all aspects of software production, from the early stages of system specification to maintaining the system after it has gone into use.",
-      "url": "https://en.wikipedia.org/wiki/Software_engineering"
-    },
-    {
-      "title": "Software Engineering Tutorial - GeeksforGeeks",
-      "text": "Aug 13, 2026 · Software Engineering is the systematic process of designing, developing, testing, and maintaining software to create reliable, efficient, and high-quality applications. It applies engineering principles, methods, and tools to develop software in a systematic manner.",
-      "url": "https://www.geeksforgeeks.org/software-engineering/software-engineering/"
-    },
-    {
-      "title": "What Does a Software Engineer Do? - Coursera",
-      "text": "Nov 18, 2026 · Software engineers design, develop, test, and maintain software applications and computer systems, combining analytical thinking and problem-solving skills to create technology solutions across industries.",
-      "url": "https://www.coursera.org/articles/software-engineer"
-    },
-    {
-      "title": "What is Software Engineering? - Michigan Technological University",
-      "text": "Software engineering is the branch of computer science that deals with the design, development, testing, and maintenance of software applications. Software engineers apply engineering principles and knowledge of programming languages to build software solutions for end users.",
-      "url": "https://www.mtu.edu/cs/undergraduate/software/what/"
-    },
-    {
-      "title": "Software Engineering BS | RIT",
-      "text": "What is Software Engineering? Software engineering uses principles of both engineering design and computer science to develop, test, deploy, maintain, and repair software applications and computer systems.",
-      "url": "https://www.rit.edu/study/software-engineering-bs"
-    },
-    {
-      "title": "Introduction to Software Engineering - GeeksforGeeks",
-      "text": "Aug 18, 2026 · The main responsibility of a software engineer is to develop useful computer programs and applications. Working in teams, you would complete various projects and develop solutions to satisfy certain customer or corporate demands.",
-      "url": "https://www.geeksforgeeks.org/software-engineering/software-engineering-introduction-to-software-engineering/"
-    },
-    {
-      "title": "Startup company - Wikipedia",
-      "text": "Startups are typically characterized by an innovative stance, a potential for rapid growth, external funding, and vulnerability. [6] Startups typically begin with a founder or co-founders who have a way to solve a problem.",
-      "url": "https://en.m.wikipedia.org/wiki/Startup_company"
-    },
-    {
-      "title": "Startups - TechCrunch",
-      "text": "Tech startup news that breaks down the funding, growth, and long-term trajectory of companies across every stage and industry. Startup coverage includes climate, crypto, fintech, SaaS,...",
-      "url": "https://techcrunch.com/category/startups/"
-    },
-    {
-      "title": "Machine learning - Wikipedia",
-      "text": "Machine learning (ML), reorganised and recognised as its own field, started to flourish in the 1990s. The field changed its goal from achieving artificial intelligence to tackling solvable problems of a practical nature.",
-      "url": "https://en.wikipedia.org/wiki/Machine_learning"
-    },
-    {
-      "title": "Machine Learning Tutorial - GeeksforGeeks",
-      "text": "Oct 1, 2026 · Machine Learning (ML) is a branch of Artificial Intelligence that enables computers to learn from data and make predictions or decisions without being explicitly programmed for every task.",
-      "url": "https://www.geeksforgeeks.org/machine-learning/machine-learning-tutorial/"
-    },
-    {
-      "title": "What is machine learning? - IBM",
-      "text": "Nov 23, 2026 · Machine learning is the subset of AI focused on algorithms that analyze and “learn” the patterns of training data in order to make accurate inferences about new data.",
-      "url": "https://www.ibm.com/think/topics/machine-learning"
-    },
-    {
-      "title": "What is Machine Learning? How It Works, Types and Use Cases",
-      "text": "Machine learning (ML) is a subset of artificial intelligence (AI) that enables systems to learn from data rather than relying on explicit programming. Instead of simply analyzing information, ML models identify patterns, improve with experience and generate predictions or decisions automatically.",
-      "url": "https://www.databricks.com/blog/machine-learning"
-    },
-    {
-      "title": "Machine learning, explained - MIT Sloan",
-      "text": "Apr 21, 2021 · What is machine learning? Machine learning is a subfield of artificial intelligence, which is broadly defined as the capability of a machine to imitate intelligent human behavior. Artificial intelligence systems are used to perform complex tasks in a way that is similar to how humans solve problems.",
-      "url": "https://mitsloan.mit.edu/ideas-made-to-matter/machine-learning-explained"
-    },
-    {
-      "title": "Machine Learning | Google for Developers",
-      "text": "An introduction to the characteristics of machine learning datasets, and how to prepare your data to ensure high-quality results when training and evaluating your model.",
-      "url": "https://developers.google.com/machine-learning/crash-course"
-    },
-    {
-      "title": "Chrome DevTools | Chrome for Developers",
-      "text": "Chrome DevTools is a set of web developer tools built directly into the Google Chrome browser. DevTools lets you edit pages on-the-fly and diagnose problems quickly, which helps you build better websites, faster.",
-      "url": "https://developer.chrome.com/docs/devtools"
-    },
-    {
-      "title": "Developer Tools for Windows | Microsoft Developer",
-      "text": "Discover the best developer tools for Windows — Windows Terminal, WSL, PowerToys, WinGet, and more.",
-      "url": "https://developer.microsoft.com/en-us/windows/dev-tools"
-    },
-    {
-      "title": "Open Chrome DevTools | Chrome for Developers",
-      "text": "Dec 14, 2018 · To open the last DevTools panel, click the more_vert button to the right of the address bar and select More Tools > Developer Tools. Alternatively, you can open the last panel with a shortcut.",
-      "url": "https://developer.chrome.com/docs/devtools/open/"
-    },
-    {
-      "title": "Browser Developer Tools - GeeksforGeeks",
-      "text": "Jul 13, 2026 · Every web developer relies on built-in Browser Developer Tools (DevTools) to inspect, debug, and optimize web pages through real-time interaction with HTML, CSS, JavaScript, network, performance, and accessibility features.",
-      "url": "https://www.geeksforgeeks.org/javascript/browser-developer-tools/"
-    },
-    {
-      "title": "Product design - Wikipedia",
-      "text": "The product design process is a set of strategic and tactical activities, from idea generation to commercialization, used to create a product design. In a systematic approach, product designers conceptualize and evaluate ideas, turning them into tangible inventions and products.",
-      "url": "https://en.wikipedia.org/wiki/Product_design"
-    },
-    {
-      "title": "What is product design? Definition, process, tools & more",
-      "text": "Oct 4, 2023 · The goal of product design is to ideate, design, and iterate on products that meet a specific user need, make sense from a business perspective, and compete successfully in their given market.",
-      "url": "https://www.uxdesigninstitute.com/blog/what-is-product-design/"
-    },
-    {
-      "title": "What is Product Design: A Comprehensive Guide - Figma",
-      "text": "Product design is the practice of shaping how a product works, feels, and fits into people’s lives, from the earliest concept to the final shipped experience. It sits at the intersection of user needs and business goals.",
-      "url": "https://www.figma.com/resource-library/what-is-product-design/"
-    },
-    {
-      "title": "What Is Product Design? The Complete Guide (2026)",
-      "text": "May 2, 2026 · What is product design: the discipline of shaping a digital product's function, form, and experience to solve real user problems and meet business goals. It spans user research, wireframing, prototyping, testing, and iteration, not just visual polish.",
-      "url": "https://www.parallelhq.com/blog/what-product-design"
-    },
-    {
-      "title": "What Is a Product Designer? Salaries, Skills, and More",
-      "text": "Jun 18, 2026 · Product design is the process of creating a digital or physical good. The process is generally grounded in research and involves keeping the user’s experience in mind. Product design has, in recent years, become associated with digital products like software or apps.",
-      "url": "https://www.coursera.org/articles/what-is-a-product-designer"
-    },
-    {
-      "title": "What is Product Design? A Step-by-Step Guide - Atlassian",
-      "text": "What is product design? Product design is the strategic process of identifying user problems and creating solutions that are both functional and beneficial to use. It combines creative thinking with business objectives, ensuring that every design decision serves both user needs and company goals.",
-      "url": "https://www.atlassian.com/agile/product-management/product-design"
     }
   ]
 }
