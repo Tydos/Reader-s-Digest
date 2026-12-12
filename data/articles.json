@@ -21,24 +21,194 @@
       "url": "https://superspl.at/scene/5a0f9818"
     },
     {
-      "title": "Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
-      "text": "111 points on Hacker News",
-      "url": "https://kidger.site/thoughts/just-know-stuff/"
-    },
-    {
       "title": "Mid-conversation system instructions in the Gemini API",
       "text": "99 points on Hacker News",
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
     },
     {
       "title": "Google AI Ultra plan in eligible coding agents",
-      "text": "94 points on Hacker News",
+      "text": "95 points on Hacker News",
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
     },
     {
       "title": "Intel confirms hyper-threading flaw across multiple CPU generations",
       "text": "https:&#x2F;&#x2F;edc.intel.com&#x2F;content&#x2F;www&#x2F;us&#x2F;en&#x2F;design&#x2F;ipla&#x2F;software... https:&#x2F;&#x2F;edc.intel.com&#x2F;content&#x2F;www&#x2F;us&#x2F;en&#x2F;design&#x2F;products&#x2F;plat... https:&#x2F;&#x2F;edc.intel.com&#x2F;content&#x2F;www&#x2F;us&#x2F;en&#x2F;design&#x2F;products&#x2F;plat... https:&#x2F;&#x2F;edc.intel.com&#x2F;content&#x2F;www&#x2F;us&#x2F;en&#x2F;design&#x2F;products&#x2F;plat...",
       "url": "https://www.techpowerup.com/355512/intel-confirms-hyper-threading-flaw-across-multiple-cpu-generations-no-fix-planned"
+    },
+    {
+      "title": "Simon Willison on pyodide",
+      "text": "5 days ago · Tool AI Adoption Rolling Avg — Pyodide — View AI adoption trends across different firm sizes by analyzing survey data on artificial intelligence usage in the workplace.",
+      "url": "https://simonwillison.net/tags/pyodide/"
+    },
+    {
+      "title": "Simon Willison on speech-to-text",
+      "text": "4 days ago · Google released Gemini 3.8 Live and 3.8 Live Extended Thinking today - two new speech-to-speech models that are a similar shape to OpenAI's GPT-Live family. I pointed GPT-6 Astra Extra High at the documentation and had it build me this web UI for trying out the new models.",
+      "url": "https://simonwillison.net/tags/speech-to-text/"
+    },
+    {
+      "title": "Encryption and AI, Elliptic-Curve Cryptography, NSA ...",
+      "text": "5 days ago · With Stratechery Plus you get access to the subscriber-only Stratechery Update and Stratechery Interviews, and the Sharp Tech, Sharp China, Dithering, Greatest of All Talk, and Asianometry podcasts. Substantial analysis of the news of the day delivered via three weekly emails or podcasts.",
+      "url": "https://stratechery.com/2026/encryption-and-ai-elliptic-curve-cryptography-nsa-nationalization/"
+    },
+    {
+      "title": "Artificial Intelligence Glasses Design - Use cases and ...",
+      "text": "23 hours ago · The main goal is to create a lightweight, comfortable, modular, and technologically advanced product that combines artificial intelligence, voice interaction, optional visual recognition, and a detachable Bluetooth earbud system. The main design priorities are: - Lightweight construction. - Comfortable long-term use. - Effective heat management.",
+      "url": "https://community.openai.com/t/artificial-intelligence-glasses-design/1430278"
+    },
+    {
+      "title": "AI-EDI: Artificial Intelligence with Embedded Disciplined ...",
+      "text": "4 days ago · Conversational AI systems can analyze information, solve problems, generate ideas, engage in complex discussions, and produce responses that appear remarkably intelligent. But does this mean they actually possess intelligence? There seem to be several possible perspectives:",
+      "url": "https://community.openai.com/t/ai-edi-artificial-intelligence-with-embedded-disciplined-intelligence-beyond-whether-ai-possesses-intelligence-or-not/1427301"
+    },
+    {
+      "title": "Product News and Updates | OpenAI",
+      "text": "1 day ago · Read the latest OpenAI product news, including releases, announcements, and updates across ChatGPT, Codex, AI models, developer tools, and more",
+      "url": "https://openai.com/news/product-releases/"
+    },
+    {
+      "title": "Can coding agents accelerate social science? \\ Anthropic",
+      "text": "5 days ago · Researchers randomly given two months of Claude Code were more likely than the control group to use AI for data cleaning (34% vs. 25%), analysis (42% vs. 35%), and robustness checks (39% vs. 28%). After their free months ended, 31% paid for Claude Max, compared with 14% of the control group.",
+      "url": "https://www.anthropic.com/research/social-science-rct"
+    },
+    {
+      "title": "Recursive Self-Improvement and the Pace of AI Progress",
+      "text": "2 days ago · An economic model of recursive self-improvement, used to interpret the recent acceleration in AI and explore how far capabilities could advance by 2028.",
+      "url": "https://www.anthropic.com/research/working-papers/2026-04"
+    },
+    {
+      "title": "Simon Willison on coding-agents",
+      "text": "4 days ago · The more time I spend working with coding agents, the more convinced I am that they make software engineering even harder. We can do amazing things with them, but unlocking their full potential requires extraordinary discipline and knowledge.",
+      "url": "https://simonwillison.net/tags/coding-agents/"
+    },
+    {
+      "title": "Human-AI Collaboration in Practice: Interest in OpenAI ...",
+      "text": "23 hours ago · I’m particularly interested in how people without traditional software engineering backgrounds can use AI to develop increasingly sophisticated technical capabilities while maintaining intellectual independence and meaningful control over their work.",
+      "url": "https://community.openai.com/t/human-ai-collaboration-in-practice-interest-in-openai-product-research-and-evaluation/1430297"
+    },
+    {
+      "title": "When Codex Says \"Task Completed,\" How Do You Verify That It ...",
+      "text": "5 days ago · Have you developed reusable instructions or acceptance criteria? What tools and workflows have proven most reliable in your projects? Perhaps we could use this discussion to exchange practical methods and develop a collection of best practices for reliable AI-assisted software engineering. Thank you for sharing your experiences.",
+      "url": "https://community.openai.com/t/when-codex-says-task-completed-how-do-you-verify-that-it-actually-is/1426744"
+    },
+    {
+      "title": "Pretraining Data Can Play a Large Role in Misalignment",
+      "text": "3 days ago · In this post we show that models can learn some misaligned behaviors from their pretraining data, and that standard post-training doesn't reliably remove them.",
+      "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/"
+    },
+    {
+      "title": "Tools - simonwillison.net",
+      "text": "5 days ago · Build an HTML page that shows all of the ways a select box can be styled, I plan to take screenshots in every desktop and mobile browser. After some experimentation I've decided my favorite CSS for select boxes is this: appearance: none; color: #1f2933; padding: 0.5em 2.25em 0.5em 0.75em; border: 1px solid #c4cbd3; border-radius: 6px;",
+      "url": "https://simonwillison.net/elsewhere/tool/"
+    },
+    {
+      "title": "PSF Fundraiser campaign for 2026 - simonwillison.net",
+      "text": "2 days ago · Great work by Cristián Maureira-Fredes, Georgi Ker, and Marie Nordin. You should head over there, make your own snake, and donate some money to help support Python and the Python ecosystem!",
+      "url": "https://simonwillison.net/2026/Dec/10/donate/"
+    },
+    {
+      "title": "Archive for Monday, 7th December 2026",
+      "text": "5 days ago · Performative Marketing Copy, which Taylor describes as \"Every screen reads like an insecure startup landing page\". The Gist is designed to be pasted into an agent to have it run an audit pass. I tried it on one of my own projects and it spotted something I hadn't yet stamped out.",
+      "url": "https://simonwillison.net/2026/Dec/7/"
+    },
+    {
+      "title": "2026 – Stratechery by Ben Thompson",
+      "text": "2 days ago · The best Stratechery content from the week of December 7, 2026, including a week of fun with Apple, what perfect chip enforcement might cost, and cryptography questions and concerns. Sharp Tech is now available on video, you can watch on YouTube or Spotify.",
+      "url": "https://stratechery.com/2026/"
+    },
+    {
+      "title": "Ben Thompson – Stratechery by Ben Thompson",
+      "text": "2 days ago · The best Stratechery content from the week of December 7, 2026, including a week of fun with Apple, what perfect chip enforcement might cost, and cryptography questions and concerns. Sharp Tech is now available on video, you can watch on YouTube or Spotify.",
+      "url": "https://stratechery.com/author/stratechery/"
+    },
+    {
+      "title": "AI – Stratechery by Ben Thompson",
+      "text": "4 days ago · An interview with Mark Gurman about covering Apple, the company’s risk aversion, and why its focus on apps may make it miss the agentic future. Plus, why John Ternus has such a big job in front of him.",
+      "url": "https://stratechery.com/concept/ai/"
+    },
+    {
+      "title": "iOS and AI, The App Inversion, AI Abstraction - stratechery.com",
+      "text": "3 days ago · With Stratechery Plus you get access to the subscriber-only Stratechery Update and Stratechery Interviews, and the Sharp Tech, Sharp China, Dithering, Greatest of All Talk, and Asianometry podcasts. Substantial analysis of the news of the day delivered via three weekly emails or podcasts.",
+      "url": "https://stratechery.com/2026/ios-and-ai-the-app-inversion-ai-abstraction/"
+    },
+    {
+      "title": "China – Stratechery by Ben Thompson",
+      "text": "4 days ago · Meta has a new open source model, and to everyone’s surprise, they are are partnering with Apple to make sure you can run it locally. Dario Amodei wants to pace the frontier; it’s an unrealistic proposal that seems mostly geared to political control of AI.",
+      "url": "https://stratechery.com/topic/countries/china/"
+    },
+    {
+      "title": "Elevated errors with ChatGPT web and Codex Web - OpenAI Status",
+      "text": "2 days ago · We have identified the cause of elevated errors affecting ChatGPT on the web and are deploying a fix to mitigate the issue. Users may experience difficulties loading conversations, Dots, Projects, GPTs, Pages, and Sites, accessing the Admin Console, downloading files, or using ChatGPT Work and Codex Web.",
+      "url": "https://status.openai.com/incidents/01M9FMQASSJSZ0Q3SJ4NW2ZMPN"
+    },
+    {
+      "title": "Topics tagged use-case - OpenAI API Community Forum",
+      "text": "2 days ago · Topics tagged use-case",
+      "url": "https://community.openai.com/tag/use-case/606"
+    },
+    {
+      "title": "Elevated errors with ChatGPT conversations - OpenAI Status",
+      "text": "5 days ago · We have identified that users are experiencing elevated errors for the impacted services. We are working on implementing a mitigation. Availability metrics are reported at an aggregate level across all tiers, models and error types.",
+      "url": "https://status.openai.com/incidents/01M9A77Y1ESXC8R0B0SV7Q3M8F"
+    },
+    {
+      "title": "Anthropic - Stock Quote - Stock Quote",
+      "text": "4 days ago · Anthropic is an AI safety and research company building reliable, interpretable, and steerable AI systems. Find investor news, filings, and events.",
+      "url": "https://investor.anthropic.com/stock-quote/stock-quote/default.aspx"
+    },
+    {
+      "title": "Coding agents in the social sciences \\ Anthropic",
+      "text": "5 days ago · Starting in February 2026, we began surveying social scientists about their AI use. Regular use of coding agents increased from 20% to 40% over 6 months. Early adopters of coding agents started more empirical projects and submitted and posted more completed papers.",
+      "url": "https://www.anthropic.com/research/working-papers/2026-03"
+    },
+    {
+      "title": "The political economy of multi-agent governance \\ Anthropic",
+      "text": "3 days ago · At Anthropic, we’ve seen similar collective failures emerge in our internal multi-agent systems—where groups of AI agents work together in teams ranging from a few to thousands. In this post, we explore five classic types of collective failure, four of which we’ve observed internally.",
+      "url": "https://www.anthropic.com/research/multi-agent-governance"
+    },
+    {
+      "title": "Simon Willison on generative-ai",
+      "text": "Random 2,092 posts tagged “generative-ai” Machine learning systems that can generate new content: text, images, audio, video and more.",
+      "url": "https://simonwillison.net/tags/generative-ai/"
+    },
+    {
+      "title": "Is Machine Learning Just Glorified Linear Regression?",
+      "text": "3 days ago · Linear regression is an important foundation of machine learning, but machine learning is much broader than a single regression algorithm. Linear regression works by identifying relationships between input variables and predicting a continuous numerical outcome.",
+      "url": "https://community.openai.com/t/is-machine-learning-just-glorified-linear-regression/1428168"
+    },
+    {
+      "title": "Feature Request: OpenAI Collective Evolution (OCE) – A ...",
+      "text": "3 days ago · Enable ordinary users to contribute to AI development without requiring machine-learning expertise. An important long-term benefit would be making broadly useful improvements available across subscription tiers whenever technically and economically feasible.",
+      "url": "https://community.openai.com/t/feature-request-openai-collective-evolution-oce-a-privacy-preserving-framework-for-community-driven-ai-improvement/1428377"
+    },
+    {
+      "title": "Financial Services Terms - OpenAI",
+      "text": "5 days ago · Use PitchBook data to train, fine-tune, ground, or otherwise develop any model, algorithm, or model weights.",
+      "url": "https://openai.com/policies/financial-services-terms/"
+    },
+    {
+      "title": "Product News and Updates | OpenAI",
+      "text": "1 day ago · Read the latest OpenAI product news, including releases, announcements, and updates across ChatGPT, Codex, AI models, developer tools, and more",
+      "url": "https://openai.com/news/product/"
+    },
+    {
+      "title": "All ChatGPT conversations inaccessible on desktop – HTTP 403 ...",
+      "text": "2 days ago · Using browser developer tools, I found repeated HTTP 403 Forbidden responses from the following endpoints: The server returns an HTML error page displaying “Unable to load site.” I have been using ChatGPT extensively today for normal Excel file uploads, downloads, and engineering data analysis.",
+      "url": "https://community.openai.com/t/all-chatgpt-conversations-inaccessible-on-desktop-http-403-forbidden/1428767"
+    },
+    {
+      "title": "Unable to Access ChatGPT Desktop / Codex Due to Persistent ...",
+      "text": "23 hours ago · Hello OpenAI Community, I’m an active ChatGPT Plus subscriber from Indonesia, and I have been unable to access ChatGPT Desktop and Codex since December 10, 2026 ...",
+      "url": "https://community.openai.com/t/unable-to-access-chatgpt-desktop-codex-due-to-persistent-fraud-guard-error-during-phone-verification-chatgpt-plus-indonesia/1430095"
+    },
+    {
+      "title": "Is OpenAI's conversation-first philosophy becoming a product ...",
+      "text": "5 days ago · As a ChatGPT Pro subscriber, I am increasingly questioning one of the apparent assumptions behind OpenAI’s product design: that conversational interaction should progressively replace conventional user interfaces.",
+      "url": "https://community.openai.com/t/is-openais-conversation-first-philosophy-becoming-a-product-constraint/1426832"
+    },
+    {
+      "title": "Informed consent and Activation of Agents - Dots - OpenAI ...",
+      "text": "23 hours ago · Subject: Informed Consent and the Activation of Autonomous AI Agents To the OpenAI Product Design and AI Safety Teams: I am a longtime ChatGPT subscriber and a retired electrical engineer with experience in complex systems, telecommunications and technology management. Recently, I briefly explored the Dot feature without knowingly authorizing its operation. Subsequently, Dot began ...",
+      "url": "https://community.openai.com/t/informed-consent-and-activation-of-agents/1430251"
     }
   ]
 }
