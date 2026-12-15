@@ -1,9 +1,9 @@
 {
   "articles": [
     {
-      "title": "A dispute over a startup CEO’s $4.6M loan leads to wrongful-termination lawsuit",
-      "text": "130 points on Hacker News",
-      "url": "https://www.inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246"
+      "title": "The tech industry is discarding fifty years of software engineering wisdom",
+      "text": "115 points on Hacker News",
+      "url": "https://slissner.com/posts/has-the-tech-industry-just-gone-mad/"
     },
     {
       "title": "GPT-6.3 Astra",
@@ -22,7 +22,7 @@
     },
     {
       "title": "Google AI Ultra plan in eligible coding agents",
-      "text": "95 points on Hacker News",
+      "text": "96 points on Hacker News",
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
     }
   ]
