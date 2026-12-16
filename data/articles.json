@@ -2,8 +2,13 @@
   "articles": [
     {
       "title": "The tech industry is discarding fifty years of software engineering wisdom",
-      "text": "115 points on Hacker News",
+      "text": "189 points on Hacker News",
       "url": "https://slissner.com/posts/has-the-tech-industry-just-gone-mad/"
+    },
+    {
+      "title": "Google suspends work with AI data labeling startup Mercor",
+      "text": "30 points on Hacker News",
+      "url": "https://www.forbes.com/sites/rashishrivastava/2026/12/11/google-pauses-work-with-ai-data-labeler-mercor/"
     },
     {
       "title": "GPT-6.3 Astra",
@@ -14,11 +19,6 @@
       "title": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
       "text": "https:&#x2F;&#x2F;x.com&#x2F;0x0SojalSec&#x2F;status&#x2F;2131363096803586440 https:&#x2F;&#x2F;x.com&#x2F;frenlick&#x2F;status&#x2F;2131201312100688370 https:&#x2F;&#x2F;cybernews.com&#x2F;security&#x2F;nightmare-eclipse-abdelhamid-...",
       "url": "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/"
-    },
-    {
-      "title": "Show HN: Gaussian Splat of a Blue Morpho Didius",
-      "text": "Setup: https:&#x2F;&#x2F;x.com&#x2F;DanyBittel&#x2F;status&#x2F;2097631968401777102 Morpho Achilles: https:&#x2F;&#x2F;superspl.at&#x2F;scene&#x2F;f51d32be Morpho Rhetenor: Helena: https:&#x2F;&#x2F;superspl.at&#x2F;scene&#x2F;e9214ff8 Morpho Telemachus: https:&#x2F;&#x2F;superspl.at&#x2F;scene&#x2F;f01c6926 Morpho Peleides: https:&#x2F;&#x2F;superspl.at&#x2F;scene&#x2F;baaae044",
-      "url": "https://superspl.at/scene/5a0f9818"
     },
     {
       "title": "Google AI Ultra plan in eligible coding agents",
