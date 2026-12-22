@@ -1,14 +1,24 @@
 {
   "articles": [
     {
+      "title": "The psychological operation of sentient artificial intelligence",
+      "text": "35 points on Hacker News",
+      "url": "https://sk500.online/tech/the-psychological-operation-of-sentient-artificial-intelligence/"
+    },
+    {
+      "title": "Meta allegedly seeded 82 TB of pirated books via Anna's Archive in largest known",
+      "text": "252 points on Hacker News",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months"
+    },
+    {
       "title": "Major US retailers pull AI chatbot toys after troubling consumer tests",
       "text": "122 points on Hacker News",
       "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc"
     },
     {
-      "title": "Google suspends work with AI data labeling startup Mercor",
-      "text": "31 points on Hacker News",
-      "url": "https://www.forbes.com/sites/rashishrivastava/2026/12/11/google-pauses-work-with-ai-data-labeler-mercor/"
+      "title": "Claude sabotaged latest Strata release?",
+      "text": "406 points on Hacker News",
+      "url": "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235"
     },
     {
       "title": "What Should Students of Machine Learning Still Learn?",
@@ -16,244 +26,9 @@
       "url": "https://arxiv.org/abs/2612.28743"
     },
     {
-      "title": "Simon Willison on ai",
-      "text": "2 days ago · AI makes this easier, because you can accelerate your rate of learning about different topics - IF you apply it thoughtfully and figure out the best way to use it as a learning resource. I'm having a ton of fun getting it to build me interactive explainers for things at the moment, for example.",
-      "url": "https://simonwillison.net/tags/ai/"
-    },
-    {
-      "title": "An Interview With Amazon CEO Andy Jassy About AI Investment ...",
-      "text": "4 days ago · We discuss why Jassy thinks that AI is the biggest opportunity Amazon has ever seen, its relationship with Anthropic, and end with a debate about what agentic commerce means and whether or not Amazon’s approach is good for customers.",
-      "url": "https://stratechery.com/2026/an-interview-with-amazon-ceo-andy-jassy-about-ai-investment-and-agentic-commerce/"
-    },
-    {
-      "title": "Open Conversations — From Artificial Intelligence to ...",
-      "text": "2 days ago · What began as a conversation between one human and an artificial intelligence could evolve into an ongoing collaboration between hundreds of human minds and an artificial intelligence.",
-      "url": "https://community.openai.com/t/open-conversations-from-artificial-intelligence-to-collective-human-intelligence/1442054"
-    },
-    {
-      "title": "Congratulations, OpenAI: From Artificial Intelligence to ...",
-      "text": "5 days ago · In one personal experiment, developing six JavaScript bookmarklets with the highest-effort Astra configuration consumed approximately one-third of my five-hour allowance. Correcting errors consumed another third. Completing the final quality assurance exceeded what remained.",
-      "url": "https://community.openai.com/t/congratulations-openai-from-artificial-intelligence-to-human-agents/1434591"
-    },
-    {
-      "title": "OpenAI Academy",
-      "text": "4 days ago · Unlock the new opportunities of the AI era by equipping yourself with the knowledge and skills to harness artificial intelligence effectively.",
-      "url": "https://academy.openai.com/public/clubs/champions-ecqup/content/collections/business-value-2026-12-17"
-    },
-    {
-      "title": "[December 17] Codex bootcamp 301 - Video | OpenAI Academy",
-      "text": "3 days ago · Recording of our December 10 Codex Bootcamp session on agentic coding.",
-      "url": "https://academy.openai.com/public/videos/december-17-codex-bootcamp-301-2026-12-18"
-    },
-    {
-      "title": "Advancing the Model Hardware Standard with Arm \\ Anthropic",
-      "text": "5 days ago · For the past year, Anthropic and HHMI Janelia Research Campus have been working with the compute platform company Arm to bring the Model Hardware Standard (MHS) to a wider range of equipment, from sensors to robots. MHS is a specification that allows AI agents to safely operate physical devices.",
-      "url": "https://www.anthropic.com/news/model-hardware-standard-arm"
-    },
-    {
-      "title": "AI for Scientific Discovery: How Researchers Use Claude",
-      "text": "5 days ago · Artificial intelligence is reshaping scientific discovery. This paper studies how scientists use AI, drawing on 207,000 research sessions on Claude and Claude Code analyzed with privacy-preserving methods and supplemented with a survey of 528 scientists.",
-      "url": "https://www.anthropic.com/research/working-papers/2026-05"
-    },
-    {
-      "title": "Simon Willison on coding-agents",
-      "text": "2 days ago · The more time I spend working with coding agents, the more convinced I am that they make software engineering even harder. We can do amazing things with them, but unlocking their full potential requires extraordinary discipline and knowledge.",
-      "url": "https://simonwillison.net/tags/coding-agents/"
-    },
-    {
-      "title": "Simon Willison on llm",
-      "text": "3 days ago · LLM is my command-line tool for running prompts against Large Language Models. I fixed this plugin for compatibility with the latest LLM releases. It uses your existing OpenAI Codex/ChatGPT session to provide access to models that are then billed to your existing subscription.",
-      "url": "https://simonwillison.net/tags/llm/"
-    },
-    {
-      "title": "Simon Willison on llms",
-      "text": "Large Language Models (LLMs) are the class of technology behind generative text AI systems like OpenAI's ChatGPT, Google's Gemini and Anthropic's Claude. There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text.",
-      "url": "https://feeds.simonwillison.net/tags/llms/"
-    },
-    {
-      "title": "Simon Willison on youtube",
-      "text": "1 day ago · I've just released a datasette-lite npm package which turns Datasette Lite into a reusable Web Component - something you can install with npm or load directly from a CDN.",
-      "url": "https://simonwillison.net/tags/youtube/"
-    },
-    {
-      "title": "Simon Willison on generative-ai",
-      "text": "2 days ago · Machine learning systems that can generate new content: text, images, audio, video and more. There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text.",
-      "url": "https://simonwillison.net/tags/generative-ai/"
-    },
-    {
-      "title": "Silent modification of software engineering requirements ...",
-      "text": "6 days ago · It is that the model silently modifies agreed software engineering requirements, provides implementation instructions based on those modified requirements, and subsequently presents the resulting implementation as ready for testing.",
-      "url": "https://community.openai.com/t/silent-modification-of-software-engineering-requirements-during-safety-interventions-in-legitimate-game-development/1432324"
-    },
-    {
-      "title": "ChatGPT Plus is becoming unsustainable for software ...",
-      "text": "4 days ago · With GPT-5.6, I could work on complex software engineering projects for days. Now, entire five-hour usage allowances can disappear after just a handful of implementation requests.",
-      "url": "https://community.openai.com/t/chatgpt-plus-is-becoming-unsustainable-for-software-engineering-usage-regression-and-locked-instant-conversations/1434786"
-    },
-    {
-      "title": "Introducing OpenAI Voyager and GPT-Ada",
-      "text": "17 hours ago · Introducing OpenAI Voyager OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
-      "url": "https://community.openai.com/t/introducing-openai-voyager-and-gpt-ada/1444596"
-    },
-    {
-      "title": "OpenAI Newsroom | Engineering",
-      "text": "3 days ago · Stay up to speed on the rapid advancement of AI technology and the benefits it offers to humanity.",
-      "url": "https://openai.com/news/engineering/"
-    },
-    {
-      "title": "OpenAI Newsroom | Research",
-      "text": "17 hours ago · Stay up to speed on the rapid advancement of AI technology and the benefits it offers to humanity.",
-      "url": "https://openai.com/news/research/"
-    },
-    {
-      "title": "Archive for Wednesday, 16th December 2026",
-      "text": "5 days ago · Datasette Enrichments provides a way to apply row-by-row transformations to a table, for things like Geocoding or extracting data using regular expressions. The latest release adds support for Datasette Agent, so your agent can now suggest and configure enrichments for you to run against your data.",
-      "url": "https://simonwillison.net/2026/Dec/16/"
-    },
-    {
-      "title": "Using Fly Sprites as a sandboxed code execution environment ...",
-      "text": "6 days ago · I've been looking for ways to add sandboxed code execution to Datasette Agent, to support things like importing arbitrary data and running data cleanup operations that can't be expressed using just SQL queries.",
-      "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/"
-    },
-    {
-      "title": "Archive for Thursday, 17th December 2026",
-      "text": "4 days ago · Enrichment plugin for running regular expression transformations against data stored in SQLite, using Google's re2 library.",
-      "url": "https://simonwillison.net/2026/Dec/17/"
-    },
-    {
-      "title": "Logistics – Stratechery by Ben Thompson",
-      "text": "4 days ago · Airbnb and DoorDash both created new markets where ones did not previously exist; they are startups played on “hard” mode. It is all but impossible to beat an Aggregator head-on, as Walmart is trying to do with Amazon. The solution instead is to build a platform like Shopify.",
-      "url": "https://stratechery.com/topic/industries/logistics/"
-    },
-    {
-      "title": "The 2026 Stratechery Year in Review – Stratechery by Ben Thompson",
-      "text": "17 hours ago · Autonomy and Innovation — Incentives favor offense when it comes to agentic cybersecurity; it’s the same dynamic that will limit incumbents and fuel startups in the long run.",
-      "url": "https://stratechery.com/2026/the-2026-stratechery-year-in-review/"
-    },
-    {
-      "title": "2026 – Stratechery by Ben Thompson",
-      "text": "4 days ago · The best Stratechery content from the week of December 14, 2026, including the future of devices in an AI world, widgets and Skydive, and Andy Jassy on Amazon, AWS, and agents. Sharp Tech is now available on video, you can watch on YouTube or Spotify.",
-      "url": "https://stratechery.com/2026/"
-    },
-    {
-      "title": "Ben Thompson – Stratechery by Ben Thompson",
-      "text": "5 days ago · Sharp Tech is now available on video, you can watch on YouTube or Spotify. An interview with Mark Gurman about covering Apple, the company’s risk aversion, and why its focus on apps may make it miss the agentic future. Plus, why John Ternus has such a big job in front of him.",
-      "url": "https://stratechery.com/author/stratechery/"
-    },
-    {
-      "title": "AWS – Stratechery by Ben Thompson",
-      "text": "4 days ago · Amazon’s earnings suggest that the shift away from training towards inference and agents means their bet on Trainium is paying off. Plus, additional notes on ads, agents, and sports rights.",
-      "url": "https://stratechery.com/topic/cloud-computing/aws/"
-    },
-    {
-      "title": "OpenAI's unilateral changes to Business Standard have brought ...",
-      "text": "4 days ago · We have a platform that must launch in approximately two months, outstanding commitments, and a team that has worked intensively to reach this point.",
-      "url": "https://community.openai.com/t/openais-unilateral-changes-to-business-standard-have-brought-our-startups-operations-to-a-standstill/1437695"
-    },
-    {
-      "title": "From better models to faster inference with Etched | OpenAI",
-      "text": "3 days ago · OpenAI and Etched collaborated to demonstrate how our models can dramatically accelerate this process, automatically developing and optimizing inference software for an architecture absent from the models’ training data in a matter of hours.",
-      "url": "https://openai.com/index/faster-inference-with-etched/"
-    },
-    {
-      "title": "Please Keep ChatGPT and Codex Usage Limits Separate in ...",
-      "text": "4 days ago · OpenAI is penalizing the very customers who have made ChatGPT a success. Reading this thread, the most concerning thing is that what users warned OpenAI about in November is now being reported as their actual experience in December. This is no longer simply a discussion about usage limits.",
-      "url": "https://community.openai.com/t/please-keep-chatgpt-and-codex-usage-limits-separate-in-december-2026/1411466?page=112"
-    },
-    {
-      "title": "Elevated errors across ChatGPT plans (Plus, Pro, Business ...",
-      "text": "3 days ago · We’re investigating a potential issue for the listed services and checking how it affects users. We’ll share an update when we know more. All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience.",
-      "url": "https://status.openai.com/incidents/01MA4ZBEKATQ731FN6HPE08YQ9"
-    },
-    {
-      "title": "Anthropic - Stock Quote - Stock Quote",
-      "text": "3 days ago · Anthropic is an AI safety and research company building reliable, interpretable, and steerable AI systems. Find investor news, filings, and events.",
-      "url": "https://investor.anthropic.com/stock-quote/stock-quote/default.aspx"
-    },
-    {
-      "title": "Expanding our safeguards on AI research \\ Anthropic",
-      "text": "3 days ago · We’re expanding safeguards on the use of Claude for AI research. Starting with our next Opus model, we will block research on pretraining, the first stage of building large language models (LLMs).",
-      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
-    },
-    {
-      "title": "Progress on FlashProve: New features and improved efficiency",
-      "text": "4 days ago · Today, we’re releasing an update to FlashProve that brings these proofs closer to real-world use. Cryptographic proofs could help detect a compromised server that tampers with tokens or swaps the model, and limit how much data can be exfiltrated in replies.",
-      "url": "https://www.anthropic.com/research/progress-on-flashprove"
-    },
-    {
-      "title": "Simon Willison on geospatial",
-      "text": "4 days ago · I counted all of the yurts in Mongolia using machine learning (via) Fascinating, detailed account by Monroe Clinton of a geospatial machine learning project. Monroe wanted to count visible yurts in Mongolia using Google Maps satellite view.",
-      "url": "https://simonwillison.net/tags/geospatial/"
-    },
-    {
-      "title": "Simon Willison on python",
-      "text": "3 days ago · I've always been kind of into computers since I was young. And then when film started to move from analog film to digital, I became more interested in that aspect of it. And the visual effects workflow for many years has included machine learning.",
-      "url": "https://simonwillison.net/tags/python/"
-    },
-    {
-      "title": "Introducing GPT-Live-1.2 with full-duplex video | OpenAI",
-      "text": "3 days ago · Developers can now use GPT‑Live‑1.2 in the OpenAI API, including full-duplex video capabilities. We’re also launching 10 new voices in the API across Turkish, Mandarin, Spanish, Korean, Egyptian Arabic, and Indian English—bringing the total number of API voices you can choose to 40.",
-      "url": "https://openai.com/index/introducing-gpt-live-1-2/"
-    },
-    {
-      "title": "Usage policies - OpenAI",
-      "text": "4 days ago · We empower users to innovate with AI. We build AI products that maximize helpfulness and freedom, while ensuring safety. Usage Policies are just one way we set clear expectations for the use of our products within a broader safety ecosystem that sets responsible guardrails across our services.",
-      "url": "https://openai.com/policies/usage-policies/"
-    },
-    {
-      "title": "GPT-6.3 Astra Ultra - Massive overnight degradation in ...",
-      "text": "5 days ago · Has anyone else experienced a dramatic drop in Astra’s performance around December 14-15? I’m working on a complex animation project involving a custom rendering engine, character rigs, cinematography, physics and sound design. One day, I produced over five minutes of outstanding animation. The following day, I spent 10+ hours continuously iterating and produced virtually nothing usable. I ...",
-      "url": "https://community.openai.com/t/gpt-6-3-astra-ultra-massive-overnight-degradation-in-quality/1432802"
-    },
-    {
-      "title": "Preserving Legacy Cove: Human Agency, Continuity and the ...",
-      "text": "5 days ago · I’ve worked with AI since 2013, building machine-learning models and working across successive generations of AI systems. I’ve experienced the improvements, regressions, unexpected changes and sometimes remarkable inconsistencies that accompany technological development.",
-      "url": "https://community.openai.com/t/preserving-legacy-cove-human-agency-continuity-and-the-engineering-of-ai-experiences/1433371"
-    },
-    {
-      "title": "Product News and Updates | OpenAI",
-      "text": "3 days ago · Read the latest OpenAI product news, including releases, announcements, and updates across ChatGPT, Codex, AI models, developer tools, and more",
-      "url": "https://openai.com/news/product-releases/"
-    },
-    {
-      "title": "Feature Request: Download and Import Complete Individual ...",
-      "text": "6 days ago · Printing conversations to PDF, which repeatedly gets stuck loading images, even after waiting hours. Downloading webpages, which captures only portions of long conversations. Using Chrome Developer Tools to extract JSON responses, which requires retrieving multiple paginated responses.",
-      "url": "https://community.openai.com/t/feature-request-download-and-import-complete-individual-chatgpt-conversations/1432417"
-    },
-    {
-      "title": "Release notes - OpenAI",
-      "text": "4 days ago · OpenAI release notes for ChatGPT, API Platform, and Codex. Explore the latest features, updates, and improvements across OpenAI products.",
-      "url": "https://openai.com/products/release-notes/"
-    },
-    {
-      "title": "Can't get anything done due to failing chats - ChatGPT ...",
-      "text": "5 days ago · Troubleshooting websocket with your support AI agent when developer tools > network showed nothing but 200 and 202 codes when I would be on the page/chat that is failing.",
-      "url": "https://community.openai.com/t/cant-get-anything-done-due-to-failing-chats/1434567"
-    },
-    {
-      "title": "Daybreak Blue re-verification stops before Persona with HTTP ...",
-      "text": "5 days ago · I recorded the following requests in browser developer tools during the normal setup flow. Times are UTC. ... The error type was invalid_request_error. I can share the request IDs privately with Support. I checked refresh_status before and after the 403. Both responses showed these values, with identifiers omitted. ... Both responses contained ...",
-      "url": "https://community.openai.com/t/daybreak-blue-re-verification-stops-before-persona-with-http-403-after-prior-approval/1432761"
-    },
-    {
-      "title": "Serious Product Design Flaw: All Existing Conversations ...",
-      "text": "5 days ago · Whether this is intentional or a bug, it is a serious product design flaw that undermines the continuity of ChatGPT as a long-term assistant and collaborative tool.",
-      "url": "https://community.openai.com/t/serious-product-design-flaw-all-existing-conversations-become-unusable-even-in-instant-mode-after-shared-usage-limits-are-exhausted/1434543"
-    },
-    {
-      "title": "Product Integration Should Reduce Cognitive Load, Not ...",
-      "text": "4 days ago · However, abstracting that complexity away from users is precisely what good product design should accomplish. I recently completed a PhD defense, and understanding the current ChatGPT product structure is beginning to feel like a comparable intellectual exercise.",
-      "url": "https://community.openai.com/t/product-integration-should-reduce-cognitive-load-not-increase-it/1437709"
-    },
-    {
-      "title": "Breaking What Works and Calling It Innovation: OpenAI Needs a ...",
-      "text": "6 days ago · An open letter and product-design proposal from a $100/month ChatGPT subscriber. OpenAI, when did innovation become synonymous with replacing things that already work?",
-      "url": "https://community.openai.com/t/breaking-what-works-and-calling-it-innovation-openai-needs-a-continuity-policy-for-voices-models-and-paying-subscribers/1432258"
-    },
-    {
-      "title": "A Clearer Model Strategy and More Predictable Usage Limits ...",
-      "text": "4 days ago · The actual cost structure would need to be verified by OpenAI using internal operational data, but product design should not assume in advance that one model track will necessarily be less expensive than another.",
-      "url": "https://community.openai.com/t/a-clearer-model-strategy-and-more-predictable-usage-limits-for-chatgpt/1436454"
+      "title": "Vending-Bench 3",
+      "text": "Hi HN! I&#x27;m Lukas from Andon Labs. We just posted Vending-Bench 3 where teams of AI agents run a vending enterprise, buying and selling machines and writing their own business software. Vending-Bench was created to measure long-term coherence during a time when most AIs were terrible at this. The pace at which models have improved on this dimension in the last few months is staggering. The best models don&#x27;t show degrading performance after thousands of tool calls anymore. What’s new in ",
+      "url": "https://andonlabs.com/evals/vending-bench-3"
     }
   ]
 }
