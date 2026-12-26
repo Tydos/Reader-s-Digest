@@ -1,6 +1,11 @@
 {
   "articles": [
     {
+      "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
+      "text": "90 points on Hacker News",
+      "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6"
+    },
+    {
       "title": "The psychological operation of sentient artificial intelligence",
       "text": "35 points on Hacker News",
       "url": "https://sk500.online/tech/the-psychological-operation-of-sentient-artificial-intelligence/"
@@ -11,189 +16,19 @@
       "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months"
     },
     {
-      "title": "Major US retailers pull AI chatbot toys after troubling consumer tests",
-      "text": "122 points on Hacker News",
-      "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc"
-    },
-    {
       "title": "UK Judiciary Shares AI Prompts for Litigants in Person",
-      "text": "35 points on Hacker News",
+      "text": "37 points on Hacker News",
       "url": "https://www.judiciary.uk/guidance-and-resources/artificial-intelligence/"
     },
     {
-      "title": "Vending-Bench 3",
-      "text": "Hi HN! I&#x27;m Lukas from Andon Labs. We just posted Vending-Bench 3 where teams of AI agents run a vending enterprise, buying and selling machines and writing their own business software. Vending-Bench was created to measure long-term coherence during a time when most AIs were terrible at this. The pace at which models have improved on this dimension in the last few months is staggering. The best models don&#x27;t show degrading performance after thousands of tool calls anymore. What’s new in ",
-      "url": "https://andonlabs.com/evals/vending-bench-3"
+      "title": "Iran vows to destroy US AI infrastructure if war resumes",
+      "text": "36 points on Hacker News",
+      "url": "https://www.foxnews.com/world/iran-vows-destroy-us-artificial-intelligence-infrastructure-war-resumes"
     },
     {
-      "title": "Artificial intelligence - Wikipedia",
-      "text": "Artificial intelligence (AI) is the capability of computational systems to perform tasks typically associated with human intelligence, such as learning, reasoning, problem-solving, perception, and decision-making.",
-      "url": "https://en.wikipedia.org/wiki/Artificial_intelligence"
-    },
-    {
-      "title": "Artificial intelligence (AI) | Definition, Examples, Types ...",
-      "text": "1 day ago · artificial intelligence (AI), the ability of a digital computer or computer-controlled robot to perform tasks commonly associated with intelligent beings.",
-      "url": "https://www.britannica.com/technology/artificial-intelligence"
-    },
-    {
-      "title": "What is artificial intelligence (AI)? - IBM",
-      "text": "Nov 23, 2026 · Artificial intelligence (AI) is technology that enables computers and machines to simulate human learning, comprehension, problem solving, decision making, creativity and autonomy.",
-      "url": "https://www.ibm.com/think/topics/artificial-intelligence"
-    },
-    {
-      "title": "AIJ | Artificial Intelligence | Journal - ScienceDirect",
-      "text": "The journal of Artificial Intelligence (AIJ) welcomes papers on broad aspects of AI that constitute advances in the overall field including, but not limited to, cognition and AI, automated reasoning and inference, case-based reasoning, commonsense reasoning, computer vision, constraint processing, …",
-      "url": "https://www.sciencedirect.com/journal/artificial-intelligence"
-    },
-    {
-      "title": "ARTIFICIAL INTELLIGENCE Definition & Meaning - Merriam-Webster",
-      "text": "Feb 24, 2026 · The meaning of ARTIFICIAL INTELLIGENCE is the capability of computer systems or algorithms to imitate intelligent human behavior; also, pluralartificial intelligences : a computer, computer system, or set of algorithms having this capability.",
-      "url": "https://www.merriam-webster.com/dictionary/artificial+intelligence"
-    },
-    {
-      "title": "What Is Artificial Intelligence? Definition, Uses, and Types",
-      "text": "Oct 7, 2026 · What is artificial intelligence? Artificial intelligence (AI) is the theory and development of computer systems capable of performing tasks that historically required human intelligence, such as recognizing speech, making decisions, and identifying patterns.",
-      "url": "https://www.coursera.org/articles/what-is-artificial-intelligence"
-    },
-    {
-      "title": "Software engineering - Wikipedia",
-      "text": "Software engineering is an engineering discipline that is concerned with all aspects of software production, from the early stages of system specification to maintaining the system after it has gone into use.",
-      "url": "https://en.wikipedia.org/wiki/Software_engineering"
-    },
-    {
-      "title": "Software Engineering Tutorial - GeeksforGeeks",
-      "text": "Aug 13, 2026 · Software Engineering is the systematic process of designing, developing, testing, and maintaining software to create reliable, efficient, and high-quality applications. It applies engineering principles, methods, and tools to develop software in a systematic manner.",
-      "url": "https://www.geeksforgeeks.org/software-engineering/software-engineering/"
-    },
-    {
-      "title": "What is Software Engineering? - Michigan Technological University",
-      "text": "Software engineering is the branch of computer science that deals with the design, development, testing, and maintenance of software applications. Software engineers apply engineering principles and knowledge of programming languages to build software solutions for end users.",
-      "url": "https://www.mtu.edu/cs/undergraduate/software/what/"
-    },
-    {
-      "title": "What Does a Software Engineer Do? - Coursera",
-      "text": "Nov 18, 2026 · A software engineer is a computer science professional who builds and maintains software solutions. Software engineers tend to have an overview of software systems and work to create infrastructure and systems that other developers can use, or that can scale easily as business needs grow.",
-      "url": "https://www.coursera.org/articles/software-engineer"
-    },
-    {
-      "title": "Introduction to Software Engineering - GeeksforGeeks",
-      "text": "Aug 18, 2026 · Software is a program or set of programs containing instructions that provide the desired functionality. Engineering is the process of designing and building something that serves a purpose efficiently and cost-effectively. Uses requirements analysis, design, testing, and maintenance techniques.",
-      "url": "https://www.geeksforgeeks.org/software-engineering/software-engineering-introduction-to-software-engineering/"
-    },
-    {
-      "title": "Software engineering | computer science | Britannica",
-      "text": "Jul 13, 2026 · Software engineering is the discipline concerned with the application of theory, knowledge, and practice to building reliable software systems that satisfy the computing requirements of customers and users.",
-      "url": "https://www.britannica.com/technology/software-engineering"
-    },
-    {
-      "title": "Startup company - Wikipedia",
-      "text": "Startups are typically characterized by an innovative stance, a potential for rapid growth, external funding, and vulnerability. [6] Startups typically begin with a founder or co-founders who have a way to solve a problem.",
-      "url": "https://en.wikipedia.org/wiki/Startup_company"
-    },
-    {
-      "title": "Startups | OpenAI",
-      "text": "OpenAI supports founders at every stage of their startup journey to turn ambition into products, customers, and companies. Our team of former founders, operators, and investors is here to support your journey. Ship faster with starter repos, Build Hours, and technical guides. Explore founder events and community programs that expand your network.",
-      "url": "https://openai.com/business/why-openai/startups/"
-    },
-    {
-      "title": "Y Combinator Startups in India 2026",
-      "text": "Browse 178 of the top startups funded by Y Combinator. Headquartered in India, these are some of the hottest and fastest-growing startups.",
-      "url": "https://www.ycombinator.com/companies/location/india"
-    },
-    {
-      "title": "Startups - TechCrunch",
-      "text": "Dec 16, 2026 · Tech startup news that breaks down the funding, growth, and long-term trajectory of companies across every stage and industry. Startup coverage includes climate, crypto, fintech, SaaS,...",
-      "url": "https://techcrunch.com/category/startups/"
-    },
-    {
-      "title": "Startups - Entrepreneur",
-      "text": "Growing a bootstrapped business offers maximum independence, but it comes with a unique set of challenges. Here are three strategies to overcome them.",
-      "url": "https://www.entrepreneur.com/topic/startups"
-    },
-    {
-      "title": "Machine learning - Wikipedia",
-      "text": "Machine learning (ML), reorganised and recognised as its own field, started to flourish in the 1990s. The field changed its goal from achieving artificial intelligence to tackling solvable problems of a practical nature.",
-      "url": "https://en.wikipedia.org/wiki/Machine_learning"
-    },
-    {
-      "title": "Machine Learning Tutorial - GeeksforGeeks",
-      "text": "Oct 1, 2026 · Machine Learning (ML) is a branch of Artificial Intelligence that enables computers to learn from data and make predictions or decisions without being explicitly programmed for every task.",
-      "url": "https://www.geeksforgeeks.org/machine-learning/machine-learning-tutorial/"
-    },
-    {
-      "title": "What is machine learning? - IBM",
-      "text": "Nov 23, 2026 · Machine learning is the subset of AI focused on algorithms that analyze and “learn” the patterns of training data in order to make accurate inferences about new data.",
-      "url": "https://www.ibm.com/think/topics/machine-learning"
-    },
-    {
-      "title": "Introduction to Machine Learning - GeeksforGeeks",
-      "text": "Aug 26, 2026 · Machine Learning is a technique that allows computers to learn from data and make decisions without explicit programming. It works by identifying patterns in data and using them to make predictions.",
-      "url": "https://www.geeksforgeeks.org/machine-learning/introduction-machine-learning/"
-    },
-    {
-      "title": "What is Machine Learning? How It Works, Types and Use Cases",
-      "text": "Machine learning (ML) is a subset of artificial intelligence (AI) that enables systems to learn from data rather than relying on explicit programming. Instead of simply analyzing information, ML models identify patterns, improve with experience and generate predictions or decisions automatically.",
-      "url": "https://www.databricks.com/blog/machine-learning"
-    },
-    {
-      "title": "Machine learning, explained - MIT Sloan",
-      "text": "Apr 21, 2021 · What is machine learning? Machine learning is a subfield of artificial intelligence, which is broadly defined as the capability of a machine to imitate intelligent human behavior. Artificial intelligence systems are used to perform complex tasks in a way that is similar to how humans solve problems.",
-      "url": "https://mitsloan.mit.edu/ideas-made-to-matter/machine-learning-explained"
-    },
-    {
-      "title": "Chrome DevTools | Chrome for Developers",
-      "text": "Chrome DevTools is a set of web developer tools built directly into the Google Chrome browser. DevTools lets you edit pages on-the-fly and diagnose problems quickly, which helps you build better websites, faster. Explore how AI innovations in DevTools let you do more, faster.",
-      "url": "https://developer.chrome.com/docs/devtools"
-    },
-    {
-      "title": "Open Chrome DevTools | Chrome for Developers",
-      "text": "Dec 14, 2018 · To open the last DevTools panel, click the more_vert button to the right of the address bar and select More Tools > Developer Tools. Alternatively, you can open the last panel with a shortcut.",
-      "url": "https://developer.chrome.com/docs/devtools/open/"
-    },
-    {
-      "title": "Developer Tools for Windows | Microsoft Developer",
-      "text": "Discover the best developer tools for Windows — Windows Terminal, WSL, PowerToys, WinGet, and more.",
-      "url": "https://developer.microsoft.com/en-us/windows/dev-tools"
-    },
-    {
-      "title": "Google Chrome Developer Tools - Google Chrome",
-      "text": "Test cutting-edge web platform APIs and developer tools that are updated weekly.",
-      "url": "https://www.google.com/chrome/dev/"
-    },
-    {
-      "title": "Development Tools for Software and Apps - Google Developers",
-      "text": "Discover how to build high-quality and reliable software and apps fast with our development products, solutions, tools and resources.",
-      "url": "https://developers.google.com/products/develop/"
-    },
-    {
-      "title": "developer-tools · GitHub Topics · GitHub",
-      "text": "GitHub is where people build software. More than 225 million people use GitHub to discover, fork, and contribute to over 800 million projects.",
-      "url": "https://github.com/topics/developer-tools"
-    },
-    {
-      "title": "Product design - Wikipedia",
-      "text": "The product design process is a set of strategic and tactical activities, from idea generation to commercialization, used to create a product design. In a systematic approach, product designers conceptualize and evaluate ideas, turning them into tangible inventions and products.",
-      "url": "https://en.wikipedia.org/wiki/Product_design"
-    },
-    {
-      "title": "What is product design? Definition, process, tools & more",
-      "text": "Oct 4, 2023 · The goal of product design is to ideate, design, and iterate on products that meet a specific user need, make sense from a business perspective, and compete successfully in their given market.",
-      "url": "https://www.uxdesigninstitute.com/blog/what-is-product-design/"
-    },
-    {
-      "title": "What is Product Design? — updated 2026 | IxDF",
-      "text": "What is Product Design? Product design is the process designers use to blend user needs with business goals to help brands make consistently successful products. Product designers work to optimize the user experience in the solutions they make for their users—and help their brands by making products sustainable for longer-term business needs.",
-      "url": "https://ixdf.org/literature/topics/product-design"
-    },
-    {
-      "title": "What is Product Design: A Comprehensive Guide | Figma",
-      "text": "Product design is the practice of shaping how a product works, feels, and fits into people’s lives, from the earliest concept to the final shipped experience. It sits at the intersection of user needs and business goals.",
-      "url": "https://www.figma.com/resource-library/what-is-product-design/"
-    },
-    {
-      "title": "Product Design: Definition, Process, and Examples - Shopify",
-      "text": "Dec 10, 2026 · Product design is the process of researching, brainstorming, developing, testing, and iterating products to meet precise user needs. It covers every aspect of a product’s life cycle, from conception to manufacturing, with the goal of pleasing customers and fulfilling business targets.",
-      "url": "https://www.shopify.com/blog/product-design"
+      "title": "Indie dev quits game development after $11 ChatGPT clone copies work",
+      "text": "30 points on Hacker News",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/indie-dev-quits-game-development-after-usd11-chatgpt-clone-copies-half-decade-labor-of-love-in-20-minutes-rozz-games-also-complains-of-abuse-and-threats-from-the-vibe-coding-community"
     }
   ]
 }
